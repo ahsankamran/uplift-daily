@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-11-28",
+    "cat": "Coming Together",
+    "place": "Staple Hill, England",
+    "head": "About 40 volunteers turned a bramble jungle into 14 raised beds in Staple Hill.",
+    "summary": "A patch of head-high brambles behind Page Community Hall in Staple Hill, on the edge of Bristol, has opened as a community garden with 14 raised beds, built by about 40 volunteers from five local groups. They cleared the site through the spring and summer, drilled out the concrete foundations of an old asbestos garage and installed planters made by the Downend Men in Sheds, with a £20,000 National Lottery Community Fund grant covering most of the £25,000 first phase. The beds are now let for £50 a year, with a youth centre, a local charity and residents' groups among the first takers, and volunteers have put up a frame for a polytunnel in time for the next growing season.",
+    "src": "Downend Voice",
+    "url": "https://downendvoice.co.uk/2026/11/27/ready-to-grow/",
+    "img": "https://images.unsplash.com/photo-1779760346345-669a477fa233?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Emma Renly, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-11-27",
     "cat": "Coming Together",
     "place": "Carolina Beach, North Carolina, USA",
