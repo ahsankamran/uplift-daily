@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-11-28",
+    "cat": "Human Spirit",
+    "place": "Waikiki, Honolulu, USA",
+    "head": "A Waikiki woman spent weeks tracing the family in nine photo albums left outside her building.",
+    "summary": "Rosa Lopez found nine photo albums, several of them weather-damaged, strewn on the ground outside her Waikiki condo building at the beginning of September. Semin Lagrimas, a former resident of the building, had captioned the black-and-white photographs by hand, and Lopez worked from those names for several weeks until she found a phone number for his niece, Anna Richardson, in Chicago, and texted her. Richardson, who first took the message for a scam, flew to Honolulu with her mother this month to collect the albums in person.",
+    "src": "Hawaii News Now",
+    "url": "https://www.hawaiinewsnow.com/2026/11/23/lost-found-how-old-photo-albums-tossed-out-waikiki-were-reunited-with-relatives-chicago/",
+    "img": "https://images.unsplash.com/photo-1528569937393-ee892b976859?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Laura Fuhrman, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-11-27",
     "cat": "Human Spirit",
     "place": "Manar, Uttarakhand, India",
