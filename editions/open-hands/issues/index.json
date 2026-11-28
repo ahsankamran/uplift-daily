@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-11-28",
+    "cat": "Open Hands",
+    "place": "Pantelleria, Italy",
+    "head": "A resident has given her stone dammuso to Pantelleria's new shared workshop for small farms.",
+    "summary": "Anna Verena Pestalozzi, who lived for years on Pantelleria, has given a dammuso — the island's traditional lava-stone house — to Resilea APS, the community enterprise being set up there. The mayor met her and the association on 20 November to thank her; Fondazione CON IL SUD is paying for the machinery, and her building gives the shared workshop a permanent home where small farms can process their own harvests instead of each buying equipment. The workshop sits inside EcCiCoCo, a circular-economy project that aims to keep about 250 tonnes of olive pomace, leaves and prunings on the island each year, composting them for local growers rather than sending the waste off Pantelleria.",
+    "src": "Il Giornale di Pantelleria",
+    "url": "https://www.ilgiornaledipantelleria.it/progetto-eccicoco-donazione-di-un-dammuso-per-la-realizzazione-di-un-laboratorio-di-comunita/",
+    "img": "https://images.unsplash.com/photo-1728147834425-6f6f062ce201?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Michael Martinelli, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-11-27",
     "cat": "Open Hands",
     "place": "Holbrook, New South Wales, Australia",
