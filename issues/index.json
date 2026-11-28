@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-11-28",
+    "slug": "2026-11-28",
+    "edition": 575,
+    "stories": [
+      {
+        "cat": "Quiet Kindness",
+        "place": "Chemainus, British Columbia, Canada",
+        "head": "A repair café on Vancouver Island will fix whatever the town carries in.",
+        "src": "Ladysmith Chronicle",
+        "url": "https://ladysmithchronicle.com/2026/11/24/chemainus-repair-cafe-offers-free-fixes-ahead-of-holiday-season/",
+        "img": "https://images.unsplash.com/photo-1568288796918-03e7d93306bd?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Small Wonders",
+        "place": "South Kensington, London, England",
+        "head": "A museum garden in London has turned up 92 species it had never recorded.",
+        "src": "Phys.org",
+        "url": "https://phys.org/news/2026-11-technologies-natural-history-museum-uncover.html",
+        "img": "https://images.unsplash.com/photo-1627472504037-aca04d319439?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Everyday Joy",
+        "place": "Byron, Georgia, USA",
+        "head": "A donkey called Hope has the longest tail on record.",
+        "src": "UPI",
+        "url": "https://www.upi.com/Odd_News/2026/11/25/guinness-world-records-longest-tail-donkey/9861795625258/",
+        "img": "https://images.unsplash.com/photo-1761024307456-3a6845edd084?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Nature",
+        "place": "Royal Jozini, Eswatini",
+        "head": "Five cheetah cubs have been born on a reserve in Eswatini.",
+        "src": "George Herald",
+        "url": "https://georgeherald.com/News/Article/Environment/five-healthy-cheetah-cubs-mark-next-chapter-in-eswatini-s-historic-reintroduction-202611260813",
+        "img": "https://images.unsplash.com/photo-1619494296448-ab5f847ece97?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Science & Medicine",
+        "place": "Belo Horizonte, Brazil",
+        "head": "Mosquitoes carrying a bacterium cut children's dengue infections by two thirds.",
+        "src": "News-Medical",
+        "url": "https://www.news-medical.net/news/20261123/Self-sustaining-mosquito-intervention-protects-Brazilian-children-during-record-dengue-outbreak.aspx",
+        "img": "https://images.unsplash.com/photo-1707943768453-7850f916ebde?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Global Progress",
+        "place": "25 countries in Africa",
+        "head": "Malaria vaccination has become routine in 25 African countries.",
+        "src": "Gavi, the Vaccine Alliance",
+        "url": "https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme",
+        "img": "https://images.unsplash.com/photo-1611694449252-02453c27856a?w=1600&q=80&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
     "date": "2026-11-27",
     "slug": "2026-11-27",
     "edition": 574,
