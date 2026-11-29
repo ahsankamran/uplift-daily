@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-11-29",
+    "slug": "2026-11-29",
+    "edition": 576,
+    "stories": [
+      {
+        "cat": "Quiet Kindness",
+        "place": "Moose Jaw, Saskatchewan, Canada",
+        "head": "Moose Jaw has named the couple next door its good neighbours for November.",
+        "src": "SaskToday",
+        "url": "https://www.sasktoday.ca/southwest/newsletter-southwest/dan-and-nikki-railton-named-moose-jaws-notoriously-good-neighbours-for-november-13062687",
+        "img": "https://images.unsplash.com/photo-1769698605914-f550420641fb?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Small Wonders",
+        "place": "Amundsen Sea, Antarctica",
+        "head": "A worm from the Antarctic seafloor has been named after Dolly Parton.",
+        "src": "BBC Wildlife",
+        "url": "https://www.discoverwildlife.com/animal-facts/marine-animals/dolly-parton-worm-discovery",
+        "img": "https://images.unsplash.com/photo-1551415923-31d2072bc248?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Everyday Joy",
+        "place": "Rotterdam, Netherlands",
+        "head": "Rotterdam's bin lorries have been carrying lines of poetry for 38 years.",
+        "src": "Positive News",
+        "url": "https://www.positive.news/society/good-news-stories-from-week-48-of-2026/",
+        "img": "https://images.unsplash.com/photo-1635691315495-ff39debe5764?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Nature",
+        "place": "Hainan, China",
+        "head": "The Hainan gibbon is back to 44 animals in seven family groups.",
+        "src": "People's Daily Online",
+        "url": "https://en.people.cn/n3/2026/1128/c90000-20524142.html",
+        "img": "https://images.unsplash.com/photo-1771385770247-5dcdfc966084?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Science & Medicine",
+        "place": "Seven international trials",
+        "head": "Pooling seven prostate cancer trials shows a 13-point gain in five-year survival.",
+        "src": "The Lancet",
+        "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01483-2/fulltext",
+        "img": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Global Progress",
+        "place": "Zambia",
+        "head": "The first generic doses of a twice-yearly HIV prevention shot have reached Zambia.",
+        "src": "The Global Fund",
+        "url": "https://www.theglobalfund.org/en/news/2026/2026-11-25-first-deliveries-generic-lenacapavir-hiv-prevention-arrive/",
+        "img": "https://images.unsplash.com/photo-1576671081837-49000212a370?w=1600&q=80&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "slug": "2026-11-28",
     "edition": 575,
