@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-11-29",
+    "cat": "Open Hands",
+    "place": "Ulsan, South Korea",
+    "head": "An anonymous donor has left 7.7 million won at an Ulsan welfare centre for the fourteenth November running.",
+    "summary": "A man handed two bundles of cash worth 7.7 million won to a staff member at the Hyomun-dong administrative welfare centre in Ulsan's Buk-gu district on 16 November, and left without giving his name. He has come every November since 2013, when his first gift was about 10 million won in heating-oil vouchers, and this year he said he had cashed in his reward points to add to the total, apologising that a slow economy had left him with less to give than usual. The district office says the money will go towards medical costs for residents who cannot cover their own.",
+    "src": "Segye Ilbo",
+    "url": "https://www.segye.com/newsView/20261125507239",
+    "img": "https://images.unsplash.com/photo-1643134756961-e2f24abc2919?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "minho jeong, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-11-28",
     "cat": "Open Hands",
     "place": "Pantelleria, Italy",
