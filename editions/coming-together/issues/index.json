@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-11-29",
+    "cat": "Coming Together",
+    "place": "Evanston, Illinois, USA",
+    "head": "Evanston readers put $73,797 into a bookshop that asked for $60,000.",
+    "summary": "Bookends & Beginnings, an independent bookshop on Orrington Avenue in Evanston, Illinois, has taken in $73,797 since 11 November, after owner Nina Barrett posted a video explaining that ten months of falling sales had left her short of rent and wages. The $60,000 goal was passed in under four days, and the total has kept climbing through donations, gift memberships and people simply walking in to buy books. Barrett says the money carries the shop past the New Year, and that what happens after that depends on how many of those readers keep coming through the door.",
+    "src": "The Daily Northwestern",
+    "url": "https://dailynorthwestern.com/2026/11/25/city/bookends-beginnings-to-stay-open-after-community-donates-more-than-70000/",
+    "img": "https://images.unsplash.com/photo-1761384979966-546eb28f60a7?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Farnaz Kohankhaki, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-11-28",
     "cat": "Coming Together",
     "place": "Staple Hill, England",
