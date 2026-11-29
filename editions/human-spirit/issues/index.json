@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-11-29",
+    "cat": "Human Spirit",
+    "place": "Irinjalakkuda, Kerala, India",
+    "head": "A Thrissur man has spent 27 years turning bare ground into nine jackfruit villages.",
+    "summary": "KR Jayan has created nine plavu gramam, or jackfruit villages, across four Kerala districts, starting with nine and a half acres of barren land at Mundaya, near Shoranur, that is now jackfruit forest on the banks of the Bharathapuzha. Jayan, 61, owned no land when he began in the mid-1990s, so he planted along the roadsides of Irinjalakkuda while neighbours scoffed; he keeps 24 varieties going in a home nursery, raising each sapling for a year and refusing grafting and budding in favour of seed. He collected the 29th PV Thampy Memorial Award at a ceremony in Kochi this month, and a college at Kolenchery has asked him to plant out 25 acres next.",
+    "src": "The Hindu",
+    "url": "https://www.thehindu.com/sci-tech/energy-and-environment/meet-plavu-jayan-the-man-who-created-jackfruit-villages-across-keralam/article71742292.ece",
+    "img": "https://images.unsplash.com/photo-1582989734379-8f098b902049?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "MANOJ AP, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-11-28",
     "cat": "Human Spirit",
     "place": "Waikiki, Honolulu, USA",
