@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-02",
+    "cat": "Human Spirit",
+    "place": "Saspotse, Ladakh, India",
+    "head": "A Ladakhi villager left her dead cow on the mountain for the snow leopard that killed it.",
+    "summary": "A snow leopard killed one of Deachen Chuskit's cows last winter above Saspotse, a village in Ladakh in the Indian Himalayas, and she left the carcass where it lay so the cat could finish it. Since 2002 the Snow Leopard Conservancy - India Trust has trained 130 families across 45 Ladakhi villages to run 200 homestays and has built corrals that keep predators out more than 95 percent of the time, so a lost cow no longer empties a household's savings. Retaliatory killings of snow leopards have stopped entirely in those 45 villages, and Saspotse is now building a nature interpretation centre and a community cafe.",
+    "src": "Reasons to be Cheerful",
+    "url": "https://reasonstobecheerful.world/snow-leopard-conservation-himalayas/",
+    "img": "https://images.unsplash.com/photo-1698578153726-2114cac67753?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Rapha Wilde, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-11-29",
     "cat": "Human Spirit",
     "place": "Irinjalakkuda, Kerala, India",
