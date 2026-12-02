@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-02",
+    "cat": "Coming Together",
+    "place": "Penrith, England",
+    "head": "Volunteers in Penrith raised £120,000 to rebuild the Scaws play area for children of every ability.",
+    "summary": "Scaws Recreation Group, a volunteer committee in Penrith East, Cumbria, has raised £120,000 to rebuild the play area beside Beaconside Primary School so children of different ages and abilities can use it together. The committee, chaired by Richard Scoffham, assembled the total from seven funders, among them the National Lottery, National Highways, Cumbria Community Foundation, the Frieda Scott Trust and a £15,000 grant from Penrith Town Council, which Scoffham says turned a basic equipment replacement into a wider redesign. The town council has now backed play schemes in five of Penrith's six wards from the same £90,000 reserve, including work at Fairhill, Milton Street and Pategill.",
+    "src": "Cumbria Crack",
+    "url": "https://cumbriacrack.com/2026/12/01/community-group-raises-120000-to-transform-penrith-play-park/",
+    "img": "https://images.unsplash.com/photo-1787166546771-25f13dd22c9d?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Kevin Musumbu, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-11-29",
     "cat": "Coming Together",
     "place": "Evanston, Illinois, USA",
