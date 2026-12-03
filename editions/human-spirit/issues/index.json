@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-03",
+    "cat": "Human Spirit",
+    "place": "Gulariya, Bardiya, Nepal",
+    "head": "A man who once slaughtered buffaloes in Gulariya now runs shelters for 500 stray dogs.",
+    "summary": "Prakash Malla, 39, runs two shelters in Gulariya, in Nepal's Bardiya district, housing about 500 stray dogs on one rented plot and 70 cows and 10 horses on another. Malla killed buffaloes for a living in Gulariya before turning vegan and starting the rescue work ten years ago, and he now covers more than Rs2 million a month in feed, medicine, rent and wages for five staff, largely through his own organisation, Soltis' Hope, with no government funding. A treatment centre he opened two years ago in Banke takes animals hurt on the roads from as far away as Jhapa and Mahendranagar, and he is pressing the authorities to open public shelters so the work does not rest on one household.",
+    "src": "The Kathmandu Post",
+    "url": "https://kathmandupost.com/national/2026/12/03/the-man-who-spends-his-days-rescuing-animals-others-leave-behind",
+    "img": "https://images.unsplash.com/photo-1776876128514-c0317ff4bb8f?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Anil Reddy, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-02",
     "cat": "Human Spirit",
     "place": "Saspotse, Ladakh, India",
