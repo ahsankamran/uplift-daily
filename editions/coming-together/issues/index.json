@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-03",
+    "cat": "Coming Together",
+    "place": "Isla, Malta",
+    "head": "Volunteers lifted 1,543 kilograms of waste off Isla's waterfront by hand.",
+    "summary": "Volunteers cleared 1,543kg of waste, among it 2,439 bottles, from the waterfront at Isla in Malta's Grand Harbour during a clean-up last month. The Maltese environmental NGO Żibel organised the day with support from the firm Investors Europe, and every item came out by hand rather than by machine. Żibel returns to the same stretch of shore on Saturday, this time with a coastal team and divers working the seabed below it.",
+    "src": "Lovin Malta",
+    "url": "https://lovinmalta.com/news/local/over-2400-bottles-and-1-5-tonnes-of-waste-removed-from-isla-waterfront/",
+    "img": "https://images.unsplash.com/photo-1787012472177-3ce1407e0918?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Kim Ampie, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-02",
     "cat": "Coming Together",
     "place": "Penrith, England",
