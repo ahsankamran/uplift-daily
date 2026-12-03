@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-03",
+    "cat": "Open Hands",
+    "place": "Murchison, Western Australia",
+    "head": "A 129,000-hectare pastoral station in Western Australia's Murchison has been bought for wildlife.",
+    "summary": "The Australian Wildlife Conservancy has paid a little over A$4 million for Wooleen Station, 129,000 hectares of Murchison rangeland about 700 kilometres north of Perth, and will run it as a sanctuary rather than a sheep lease. The money came from the Luckock Family Foundation, set up by the London-based financier Nick Luckock, who grew up in Victoria, visited the station in November and has pledged tens of millions of Australian dollars towards further purchases; David and Frances Pollock had already spent close to 20 years destocking the lease and letting the country recover. The conservancy counts 228 wildlife species on the property, five of them nationally threatened, and plans to carry no stock, reopen the station to visitors in 2028 and return mammals that have disappeared from the Murchison, as it has at its nearby Mount Gibson sanctuary.",
+    "src": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-03/awc-buys-wooleen-station-western-australia-pastoral-station/107426180",
+    "img": "https://images.unsplash.com/photo-1655095726648-3040147eedc7?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Gordon Hudson, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-02",
     "cat": "Open Hands",
     "place": "Bastia, Corsica, France",
