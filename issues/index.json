@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-03",
+    "slug": "2026-12-03",
+    "edition": 578,
+    "stories": [
+      {
+        "cat": "Nature",
+        "place": "Maamunagau Lagoon, Raa Atoll, Maldives",
+        "head": "A lagoon in Raa Atoll is the first manta ray nursery confirmed in the Maldives.",
+        "src": "Journal of Fish Biology",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/jfb.70747",
+        "img": "https://images.unsplash.com/photo-1646917049864-75a168b12733?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Small Wonders",
+        "place": "Ankarafantsika National Park, Madagascar",
+        "head": "Madagascar's day geckos drink from planthoppers rather than eat them.",
+        "src": "Ecology",
+        "url": "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecy.70632",
+        "img": "https://images.unsplash.com/photo-1731939035327-dc54882f88fb?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Everyday Joy",
+        "place": "Masterton, Wairarapa, New Zealand",
+        "head": "A volunteer meteor network has handed a museum a piece of the early solar system.",
+        "src": "RNZ",
+        "url": "https://www.rnz.co.nz/news/national/2955738/meteorite-fever-enthusiast-astronomers-donate-4-point-5-billion-year-old-fragment-to-auckland-museum",
+        "img": "https://images.unsplash.com/photo-1655448985613-3d16697a7250?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Quiet Kindness",
+        "place": "Kochi, Kerala, India",
+        "head": "A Kerala student club runs on one rule: learn, then bring a friend.",
+        "src": "The Better India",
+        "url": "https://thebetterindia.com/technology/student-tech-community-build-ai-projects-kerala-tinkerhub-12857358",
+        "img": "https://images.unsplash.com/photo-1758270705317-3ef6142d306f?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Science & Medicine",
+        "place": "Montreal, Canada",
+        "head": "Music dulls pain through the pleasure it gives, not the distraction.",
+        "src": "Pain",
+        "url": "https://doi.org/10.1097/j.pain.0000000000004108",
+        "img": "https://images.unsplash.com/photo-1625786682948-2168238883d2?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Global Progress",
+        "place": "Guyana",
+        "head": "Guyana has eliminated mother-to-child transmission of HIV and syphilis.",
+        "src": "World Health Organization",
+        "url": "https://www.who.int/news/item/01-12-2026-guyana-s-innovative-approach-helps-eliminate-mother-to-child-transmission-of-hiv-and-syphilis",
+        "img": "https://images.unsplash.com/photo-1759802147227-d9b32bd34996?w=1600&q=80&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "slug": "2026-12-02",
     "edition": 577,
