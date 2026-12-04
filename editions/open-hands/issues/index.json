@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-04",
+    "cat": "Open Hands",
+    "place": "Guda Sonigara, Rajasthan, India",
+    "head": "Three brothers have sent their well water to a Rajasthan village's animal trough instead of their fields.",
+    "summary": "Narayan Singh, Madan Singh and Sardar Singh Sonigara have stopped farming at their well in Guda Sonigara, near Gundoj in Rajasthan's Pali district, and laid about half a kilometre of pipe to carry its water to the village animal trough instead. The villagers covered the cost of the pipeline between them, and the trough now fills in roughly half an hour each day, so stray and household livestock can drink without walking further afield. The brothers say they will keep filling it for as long as the local shortage lasts, and will charge nothing to anyone who arrives with a tanker to draw from it.",
+    "src": "Patrika",
+    "url": "https://www.patrika.com/pali-news/pali-animal-care-priority-water-pipeline-prt-21119844",
+    "img": "https://images.unsplash.com/photo-1772948260204-e9d9c939fdd6?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Speedy Sandy, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-03",
     "cat": "Open Hands",
     "place": "Murchison, Western Australia",
