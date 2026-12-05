@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-05",
+    "cat": "Open Hands",
+    "place": "Puslinch, Ontario, Canada",
+    "head": "A Puslinch couple have given away 90 of the 110 acres they have lived on for 30 years.",
+    "summary": "Wythe and Rosemary Scrivener have donated 90 acres of their rural property in Puslinch, Ontario, to the rare Charitable Research Reserve, keeping only the 20 acres where their house stands. Wythe, an 83-year-old retired dental surgeon, said he and his wife have no children or heirs and feared the moraine's rolling hills, hardwood forest and provincially significant wetlands would be lost to quarries, subdivisions or commuter routes to Highway 401: \"We didn't want it bulldozed.\" The reserve, a Cambridge-based non-profit that holds 11 properties across Waterloo Region and Wellington County with five more due in the coming months, will keep the land natural in perpetuity for scientific research, school visits and low-impact public use such as hiking and bird watching.",
+    "src": "Wellington Advertiser",
+    "url": "https://www.wellingtonadvertiser.com/puslinch-couple-donates-90-acres-to-rare-charitable-research-reserve/",
+    "img": "https://images.unsplash.com/photo-1638042033484-2fa22a47e225?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Tamás Szabó, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-04",
     "cat": "Open Hands",
     "place": "Guda Sonigara, Rajasthan, India",
