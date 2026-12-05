@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-05",
+    "slug": "2026-12-05",
+    "edition": 580,
+    "stories": [
+      {
+        "cat": "Nature",
+        "place": "Rio de Janeiro, Brazil",
+        "head": "Humpback whales are back off Rio in numbers no one had catalogued.",
+        "src": "Mongabay",
+        "url": "https://news.mongabay.com/2026/12/digital-photography-and-ai-help-researchers-document-humpback-whales-comeback-in-rio/",
+        "img": "https://images.unsplash.com/photo-1772738358893-b9884e7b5712?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Small Wonders",
+        "place": "Ngogo, Kibale National Park, Uganda",
+        "head": "Young chimpanzees study their elders grooming as though learning a dance.",
+        "src": "Phys.org",
+        "url": "https://phys.org/news/2026-12-wild-chimpanzee-adolescence-evolved-primates.html",
+        "img": "https://images.unsplash.com/photo-1782664400470-e9eb0a948aef?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Quiet Kindness",
+        "place": "Whitehall, Michigan, United States",
+        "head": "A stranger drove five hours to hand back a grandfather's tow truck.",
+        "src": "The Spokesman-Review",
+        "url": "https://www.spokesman.com/stories/2026/nov/29/he-found-his-late-grandfathers-truck-for-sale-the-/",
+        "img": "https://images.unsplash.com/photo-1761604771236-ee674782fe28?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Everyday Joy",
+        "place": "Melbourne, Victoria, Australia",
+        "head": "A Melbourne teacher has shrunk the Kodak Brownie to under an inch.",
+        "src": "UPI",
+        "url": "https://www.upi.com/Odd_News/2026/12/04/australia-guinness-world-records-smallest-film-camera/7071796403948/",
+        "img": "https://images.unsplash.com/photo-1565552275099-250f24754660?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Science & Medicine",
+        "place": "Cambridge, England",
+        "head": "An AI reader found every kidney cancer in a screening trial.",
+        "src": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-ai-tool-kidney-cancers-real.html",
+        "img": "https://images.unsplash.com/photo-1666214282459-c7dff167ecc0?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Global Progress",
+        "place": "European Union",
+        "head": "Electric cars have outsold petrol across the EU for a full year.",
+        "src": "Euronews",
+        "url": "https://www.euronews.com/2026/12/02/fully-electric-cars-outsell-petrol-cars-in-the-eu-which-countries-are-leading-the-shift",
+        "img": "https://images.unsplash.com/photo-1748843765943-27ef9aad505d?w=1600&q=80&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "slug": "2026-12-04",
     "edition": 579,
