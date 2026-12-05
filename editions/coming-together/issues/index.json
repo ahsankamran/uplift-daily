@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-05",
+    "cat": "Coming Together",
+    "place": "Nandaly, Victoria, Australia",
+    "head": "About 12 headers stripped a Mallee farmer's crop in a single morning.",
+    "summary": "About 12 headers, 14 chaser bins and upwards of 30 trucks converged on Phil Down's grain farm near Nandaly, in Victoria's Mallee, on 4 December and stripped in a few hours a harvest that would normally take weeks. Neighbouring growers Matt Brady and Mark Roberts organised the working bee after Down was severely burned at a crop fire on 22 November, and farmers drove their own machines in from across the district to join it. Down is out of an induced coma and expects months of recovery, and his crop, one of his best, is already in.",
+    "src": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-04/mallee-community-holds-working-bee-for-critically-burned-farmer/107447626",
+    "img": "https://images.unsplash.com/photo-1635174815612-fd9636f70146?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Darla Hueske, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-03",
     "cat": "Coming Together",
     "place": "Isla, Malta",
