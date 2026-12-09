@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-09",
+    "cat": "Human Spirit",
+    "place": "Rajnagar, Bangladesh",
+    "head": "Villagers in Moulvibazar built their own 300-foot bamboo bridge across the canal.",
+    "summary": "About 15 residents of Rajnagar upazila in Moulvibazar, Bangladesh, spent 22 days building a 300-foot bamboo footbridge over the Burijuri canal, finishing it in mid-November. Minhaj Uddin, 30, began the effort; villagers and relatives working abroad raised the Tk 1 lakh it cost, and those with no money to give worked on the bridge instead, among them union council member Tafur Ali. Hundreds of families who used to cross by boat or raft now walk over it, and Rajnagar's upazila nirbahi officer, Bipul Sikdar, says he will visit the site to work out what a permanent bridge would take.",
+    "src": "The Daily Star",
+    "url": "https://www.thedailystar.net/news/news/villagers-build-300-foot-bamboo-bridge-bringing-relief-hundreds-moulvibazar-4354781",
+    "img": "https://images.unsplash.com/photo-1619746589260-a3f5174ce487?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Simon Reza, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-05",
     "cat": "Human Spirit",
     "place": "Xinxiang, Henan, China",
