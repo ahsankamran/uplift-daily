@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-09",
+    "slug": "2026-12-09",
+    "edition": 581,
+    "stories": [
+      {
+        "cat": "Nature",
+        "place": "Seoul, South Korea",
+        "head": "Twenty-seven otters are now living along Seoul's Han River.",
+        "src": "Mongabay",
+        "url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
+        "img": "https://images.unsplash.com/photo-1788207175492-53a57a451693?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Small Wonders",
+        "place": "Corsica, France",
+        "head": "Wild seabream can tell two divers apart even in matching gear.",
+        "src": "Phys.org",
+        "url": "https://phys.org/news/2026-12-wild-fish-divers-identical-gear.html",
+        "img": "https://images.unsplash.com/photo-1557912411-d290dd5aa824?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Quiet Kindness",
+        "place": "Lakeway, Texas, United States",
+        "head": "Neighbours paid to pave the road so a mother could reach the bus stop.",
+        "src": "KVUE",
+        "url": "https://www.kvue.com/article/news/community/neighbors-spend-20k-pave-travis-county-road-helping-mother/269-43df83d9-c33a-4118-b86b-6a08e6ad32ea",
+        "img": "https://images.unsplash.com/photo-1784454936095-28042e9b1652?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Everyday Joy",
+        "place": "Italy",
+        "head": "An Italian collector has amassed 24,776 different sugar packets.",
+        "src": "UPI",
+        "url": "https://www.upi.com/Odd_News/2026/12/08/italy-guinness-world-records-sugar-packets/5941796749756/",
+        "img": "https://images.unsplash.com/photo-1565428442362-847c68dd6537?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Science & Medicine",
+        "place": "87 trials worldwide",
+        "head": "Exercise lowers the risk of relapse in multiple sclerosis.",
+        "src": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-lessens-relapse-multiple-sclerosis.html",
+        "img": "https://images.unsplash.com/photo-1787647089627-5866477a33f1?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Global Progress",
+        "place": "Uzbekistan",
+        "head": "Uzbekistan has put 220,000 newly translated books on its library shelves.",
+        "src": "Reasons to be Cheerful",
+        "url": "https://reasonstobecheerful.world/translating-books-into-uzbek/",
+        "img": "https://images.unsplash.com/photo-1683178862099-325f9b29e081?w=1600&q=80&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "slug": "2026-12-05",
     "edition": 580,
