@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-09",
+    "cat": "Coming Together",
+    "place": "Pingelly, Australia",
+    "head": "A Wheatbelt town of 700 people built a gingerbread village of 1,280 houses.",
+    "summary": "Pingelly, about 150 kilometres south of Perth, took the Guinness World Record for the largest gingerbread village on 5 December with 1,280 buildings, 29 more than the New York display that had held the title since 2017. Dozens of residents mixed, baked and iced more than 8,000 sheets of gingerbread over roughly two months, joined by students from six Western Australian schools, and reworked some houses into shops and cafes to meet the rule that a tenth of a village be non-residential. The village stands in the Pingelly RSL Hall until 17 December, where each house sells for $5 in aid of the town's volunteer ambulance sub-centre.",
+    "src": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-07/pingelly-sets-world-record-for-largest-gingerbread-village/107466796",
+    "img": "https://images.unsplash.com/photo-1796552843802-2296e5a109fe?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "gustav rukhadze, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-05",
     "cat": "Coming Together",
     "place": "Nandaly, Victoria, Australia",
