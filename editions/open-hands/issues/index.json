@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-10",
+    "cat": "Open Hands",
+    "place": "Todd Brook Valley, Cheshire, United Kingdom",
+    "head": "More than 900 donations and one legacy gift have bought a 58-acre Cheshire hillside for wildlife.",
+    "summary": "Cheshire Wildlife Trust has secured Fox Hill, 58 acres of upland grazing pasture in the Todd Brook Valley in Cheshire's Peak District, after meeting the site's £420,000 cost. The final £250,000 came from more than 900 separate contributions by members, supporters and neighbours, topped up by a substantial legacy left to the trust in a supporter's will, and the hillside adjoins the trust's Aldred's Lea reserve, bringing 118 acres of the valley under one conservation plan. The trust will now dig pools and wetlands along the brook for dippers and kingfishers, grow pockets of scrub and woodland for redstarts, and graze the grassland lightly so wildflowers and pollinators return.",
+    "src": "Chester Standard",
+    "url": "https://www.chesterstandard.co.uk/news/26796004.wildlife-trust-raises-250-000-create-new-nature-reserve/",
+    "img": "https://images.unsplash.com/photo-1629899668478-73fcaa8e901e?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Jacob Amson, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-09",
     "cat": "Open Hands",
     "place": "Jeju, South Korea",
