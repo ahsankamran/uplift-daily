@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-10",
+    "cat": "Coming Together",
+    "place": "Southport, United Kingdom",
+    "head": "Volunteers packed more than 500 Christmas hampers in a single Southport morning.",
+    "summary": "More than 500 Christmas hampers were packed at Southport Synagogue on Tuesday morning and loaded into vans for delivery to families around the Merseyside town. Southport Lions and Southport Hesketh Round Table ran the packing line alongside Southport College and several local farmers, who donated much of the produce that went into the boxes. Volunteers came from businesses, charities and community groups across the town, and the hampers are now going out household by household in the run-up to Christmas.",
+    "src": "Stand Up For Southport",
+    "url": "https://standupforsouthport.com/volunteers-pack-and-deliver-over-500-christmas-hampers-for-struggling-families-in-southport",
+    "img": "https://images.unsplash.com/photo-1599059813005-11265ba4b4ce?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Joel Muniz, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-09",
     "cat": "Coming Together",
     "place": "Pingelly, Australia",
