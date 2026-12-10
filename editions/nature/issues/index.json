@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-10",
+    "cat": "Nature",
+    "place": "Arabian Peninsula",
+    "head": "The Arabian oryx is no longer a threatened species.",
+    "summary": "The Arabian oryx is no longer a threatened species.",
+    "src": "IUCN",
+    "url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red",
+    "img": "https://images.unsplash.com/photo-1784885360999-d84eebf43144?w=1600&q=80&auto=format&fit=crop",
+    "photographer": ""
+  },
+  {
     "date": "2026-12-09",
     "cat": "Nature",
     "place": "Seoul, South Korea",
