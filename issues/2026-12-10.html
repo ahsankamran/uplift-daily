@@ -1,0 +1,1001 @@
+<!doctype html>
+<html lang="en" data-palette="paper" data-mark="masthead" data-featured="cover">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Uplift — Good things, every morning.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+/* =========================================================
+   Uplift — shared styles
+   A warm, quiet editorial system.
+   ========================================================= */
+
+/* ---------- Tokens ---------- */
+:root {
+  /* Warm paper palette (default) */
+  --paper:       oklch(97.8% 0.012 84);
+  --paper-deep:  oklch(95.2% 0.018 84);
+  --rule:        oklch(78% 0.02 70);
+  --rule-soft:   oklch(88% 0.015 75);
+  --ink:         oklch(22% 0.015 60);
+  --ink-soft:    oklch(38% 0.018 60);
+  --ink-mute:    oklch(52% 0.02 65);
+  --accent:      oklch(58% 0.12 55);     /* sunrise ochre */
+  --accent-deep: oklch(46% 0.12 45);
+
+  /* Type */
+  --serif: "Spectral", "Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans:  "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --mono:  "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  /* Rhythm */
+  --measure: 68ch;
+  --gutter: clamp(20px, 3.5vw, 56px);
+  --col-gap: clamp(20px, 2.2vw, 40px);
+  --row-gap: clamp(32px, 4vw, 64px);
+}
+
+/* Palette variants driven by data-palette on <html> */
+html[data-palette="ivory"] {
+  --paper:       oklch(98.5% 0.006 95);
+  --paper-deep:  oklch(96.2% 0.010 95);
+  --rule:        oklch(80% 0.012 90);
+  --rule-soft:   oklch(90% 0.008 90);
+  --ink:         oklch(20% 0.010 90);
+  --ink-soft:    oklch(36% 0.012 90);
+  --ink-mute:    oklch(52% 0.012 90);
+  --accent:      oklch(55% 0.10 40);
+  --accent-deep: oklch(44% 0.10 35);
+}
+html[data-palette="cool"] {
+  --paper:       oklch(98% 0.006 240);
+  --paper-deep:  oklch(95.5% 0.010 240);
+  --rule:        oklch(78% 0.015 235);
+  --rule-soft:   oklch(88% 0.010 235);
+  --ink:         oklch(20% 0.015 260);
+  --ink-soft:    oklch(36% 0.015 260);
+  --ink-mute:    oklch(52% 0.015 255);
+  --accent:      oklch(52% 0.09 230);
+  --accent-deep: oklch(42% 0.09 225);
+}
+html[data-palette="dark"] {
+  --paper:       oklch(18% 0.010 70);
+  --paper-deep:  oklch(22% 0.012 70);
+  --rule:        oklch(42% 0.015 70);
+  --rule-soft:   oklch(30% 0.012 70);
+  --ink:         oklch(92% 0.012 85);
+  --ink-soft:    oklch(78% 0.015 85);
+  --ink-mute:    oklch(62% 0.018 80);
+  --accent:      oklch(72% 0.11 70);
+  --accent-deep: oklch(80% 0.11 75);
+}
+
+/* ---------- Reset / base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+html {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 18px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+body {
+  min-height: 100vh;
+  background: var(--paper);
+  overflow-x: hidden;
+}
+
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: var(--rule); }
+a:hover { text-decoration-color: var(--accent-deep); color: var(--accent-deep); }
+
+/* ---------- Masthead ---------- */
+.masthead {
+  padding: clamp(20px, 2.4vw, 36px) var(--gutter) 0;
+  border-bottom: 1px solid var(--rule-soft);
+}
+.masthead-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+.masthead-utility {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  padding-bottom: 14px;
+}
+.masthead-utility a { text-decoration: none; }
+.masthead-utility a:hover { color: var(--accent-deep); }
+.masthead-utility .issue { display: flex; gap: 18px; }
+
+.masthead-rule { border-top: 1px solid var(--rule); border-bottom: 3px double var(--rule); height: 4px; }
+.masthead-rule--thin { border-top: 1px solid var(--rule); border-bottom: none; height: 1px; }
+
+.wordmark-wrap {
+  text-align: center;
+  padding: clamp(18px, 2.6vw, 36px) 0 clamp(14px, 2vw, 26px);
+  position: relative;
+}
+.wordmark {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(48px, 9.5vw, 128px);
+  letter-spacing: 0.14em;
+  line-height: 0.95;
+  text-transform: uppercase;
+  margin: 0;
+  color: var(--ink);
+  font-feature-settings: "ss01" on;
+}
+.wordmark .sun {
+  display: inline-block;
+  width: 0.58em;
+  height: 0.29em;
+  border-top-left-radius: 999px;
+  border-top-right-radius: 999px;
+  background: var(--accent);
+  vertical-align: baseline;
+  margin: 0 0.04em -0.02em;
+  position: relative;
+  top: 0.02em;
+}
+.tagline {
+  margin: 10px 0 0;
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--ink-soft);
+  font-size: clamp(14px, 1.3vw, 17px);
+  letter-spacing: 0.01em;
+}
+
+/* Alternative wordmark — all-lowercase quiet */
+html[data-mark="quiet"] .wordmark {
+  text-transform: lowercase;
+  letter-spacing: -0.02em;
+  font-style: italic;
+  font-weight: 500;
+}
+html[data-mark="quiet"] .wordmark .sun { display: none; }
+
+/* Nav */
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: clamp(18px, 3vw, 38px);
+  padding: 14px 0 18px;
+  font-family: var(--sans);
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+.nav a {
+  text-decoration: none;
+  padding-bottom: 4px;
+  border-bottom: 1px solid transparent;
+}
+.nav a[aria-current="page"] { border-bottom-color: var(--accent); color: var(--ink); }
+.nav a:hover { color: var(--accent-deep); border-bottom-color: var(--accent); }
+
+/* ---------- Layout containers ---------- */
+.page { max-width: 1240px; margin: 0 auto; padding: 0 var(--gutter); }
+.page--narrow { max-width: 780px; }
+
+.section-label {
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: clamp(40px, 5vw, 72px) 0 clamp(20px, 2.4vw, 30px);
+}
+.section-label::before,
+.section-label::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--rule-soft);
+}
+
+/* ---------- Story primitives ---------- */
+.kicker {
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent-deep);
+  display: inline-block;
+  margin-bottom: 10px;
+}
+.headline {
+  font-family: var(--serif);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.012em;
+  color: var(--ink);
+  margin: 0;
+  text-wrap: balance;
+}
+.headline a { text-decoration: none; }
+.headline a:hover { color: var(--accent-deep); }
+.dek {
+  font-family: var(--serif);
+  color: var(--ink-soft);
+  line-height: 1.5;
+  text-wrap: pretty;
+  margin: 14px 0 0;
+}
+.byline {
+  font-family: var(--sans);
+  font-size: 11.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  margin-top: 14px;
+}
+.byline .dot { margin: 0 8px; opacity: 0.5; }
+
+.photo {
+  display: block;
+  position: relative;
+  background: var(--paper-deep);
+  overflow: hidden;
+}
+.photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.photo-credit {
+  font-family: var(--sans);
+  font-size: 10.5px;
+  color: var(--ink-mute);
+  letter-spacing: 0.06em;
+  margin-top: 8px;
+}
+
+/* Striped fallback */
+.photo--placeholder::before {
+  content: "";
+  position: absolute; inset: 0;
+  background:
+    repeating-linear-gradient(135deg,
+      color-mix(in oklch, var(--ink) 6%, transparent) 0 2px,
+      transparent 2px 14px),
+    var(--paper-deep);
+}
+.photo--placeholder::after {
+  content: attr(data-label);
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--ink-mute);
+  text-transform: uppercase;
+}
+
+/* ---------- Footer ---------- */
+.foot {
+  border-top: 1px solid var(--rule-soft);
+  margin-top: clamp(60px, 8vw, 120px);
+  padding: clamp(28px, 3.5vw, 48px) var(--gutter) clamp(24px, 3vw, 40px);
+}
+.foot-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: baseline;
+  flex-wrap: wrap;
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+}
+.foot-inner a { text-decoration: none; }
+.foot-links { display: flex; gap: 22px; flex-wrap: wrap; }
+
+/* ---------- Utility ---------- */
+.hairline { height: 1px; background: var(--rule-soft); }
+.rule-thick { height: 1px; background: var(--rule); }
+
+/* ---------- Signup inline ---------- */
+.signup-inline {
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+  padding: clamp(40px, 5vw, 72px) 0;
+}
+.signup-inline h2 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(28px, 3.4vw, 40px);
+  letter-spacing: -0.01em;
+  margin: 0 0 10px;
+  text-wrap: balance;
+}
+.signup-inline p {
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--ink-soft);
+  margin: 0 0 26px;
+}
+.signup-form {
+  display: flex;
+  gap: 0;
+  border-bottom: 1px solid var(--ink);
+  max-width: 460px;
+  margin: 0 auto;
+  align-items: stretch;
+}
+.signup-form input {
+  flex: 1;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 17px;
+  padding: 12px 4px;
+  outline: none;
+}
+.signup-form input::placeholder { color: var(--ink-mute); font-style: italic; }
+.signup-form button {
+  border: 0;
+  background: transparent;
+  color: var(--accent-deep);
+  font-family: var(--sans);
+  font-size: 12px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  padding: 0 6px 0 18px;
+  cursor: pointer;
+}
+.signup-form button:hover { color: var(--ink); }
+
+.signup-meta {
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  margin-top: 16px;
+}
+
+/* ---------- Print ---------- */
+@media print {
+  @page { size: Letter; margin: 0.6in 0.55in; }
+  html, body { background: #fff !important; color: #111 !important; font-size: 11pt; }
+  .tweaks-panel, .nav, .masthead-utility, .signup-inline, .foot,
+  section[aria-labelledby="yesterday-h"], .today-label .note,
+  .featured-meta a, .featured a.photo[href]::after { display: none !important; }
+  a { color: inherit !important; text-decoration: none !important; }
+  .masthead { padding: 0; border-bottom: 1px solid #999; margin-bottom: 18pt; }
+  .masthead-rule { border-color: #777; }
+  .masthead-rule--thin { border-color: #bbb; }
+  .wordmark-wrap { padding: 8pt 0 6pt; }
+  .wordmark { font-size: 42pt !important; letter-spacing: 0.14em; }
+  .tagline { font-size: 10pt; margin-top: 4pt; }
+  .page { max-width: none; padding: 0; }
+  .dateline { padding: 6pt 0; margin-bottom: 14pt; font-size: 8pt; border-bottom: 1px solid #ccc; }
+  .today-label { margin-bottom: 12pt; }
+  .today-label .greeting { font-size: 16pt; }
+  .featured { display: block !important; padding-bottom: 16pt; border-bottom: 1px solid #ccc; }
+  .featured .photo { aspect-ratio: 16/7 !important; max-height: 3.2in; margin-bottom: 10pt; }
+  .featured .photo img { object-fit: cover; }
+  .featured .headline { font-size: 28pt !important; line-height: 1.05; margin: 6pt 0; }
+  .featured .dek { font-size: 12pt; line-height: 1.45; }
+  .featured .featured-text { max-width: none; }
+  .featured-meta { margin-top: 8pt; }
+  .featured-meta .byline { font-size: 8pt; color: #444; }
+  .two-up {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 22pt !important;
+    padding: 14pt 0 0 !important;
+    border-bottom: 0 !important;
+    page-break-inside: avoid;
+  }
+  .two-up .story-card .photo { aspect-ratio: 3/2 !important; max-height: 1.8in; margin-bottom: 8pt; }
+  .two-up .headline { font-size: 16pt !important; line-height: 1.15; }
+  .two-up .dek { font-size: 10.5pt; line-height: 1.4; }
+  .two-up .byline { font-size: 7.5pt; margin-top: 6pt; }
+  .kicker { font-size: 8pt; margin-bottom: 4pt; }
+  .photo--placeholder::before, .photo--placeholder::after { display: none; }
+  .photo { background: #f0ece4; }
+}
+
+/* ---------- Tweaks panel ---------- */
+.tweaks-panel {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 280px;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  padding: 18px 20px 20px;
+  font-family: var(--sans);
+  font-size: 12px;
+  color: var(--ink);
+  z-index: 80;
+  box-shadow: 0 20px 40px -20px rgba(0,0,0,0.18), 0 2px 4px rgba(0,0,0,0.04);
+  display: none;
+}
+.tweaks-panel.is-open { display: block; }
+.tweaks-panel h3 {
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  margin: 0 0 14px;
+  font-weight: 500;
+}
+.tweaks-group { margin-bottom: 14px; }
+.tweaks-group > label {
+  display: block;
+  font-size: 10.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  margin-bottom: 6px;
+}
+.tweaks-opts { display: flex; gap: 6px; flex-wrap: wrap; }
+.tweaks-opts button {
+  border: 1px solid var(--rule);
+  background: transparent;
+  color: var(--ink-soft);
+  font-family: var(--sans);
+  font-size: 11px;
+  padding: 6px 10px;
+  cursor: pointer;
+  letter-spacing: 0.04em;
+  border-radius: 2px;
+}
+.tweaks-opts button[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+.tweaks-close {
+  position: absolute;
+  top: 10px; right: 12px;
+  background: transparent; border: 0;
+  color: var(--ink-mute);
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1;
+}
+
+/* SECTION-NAV-CSS:START */
+.section-nav {
+  border-top: 1px solid var(--rule-soft);
+  border-bottom: 1px solid var(--rule-soft);
+  padding: 12px var(--gutter);
+}
+.section-nav-inner {
+  max-width: 1240px; margin: 0 auto;
+  display: flex; flex-wrap: wrap; gap: 6px 22px; align-items: baseline;
+  font-family: var(--sans); font-size: 11px; letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.section-nav .label { color: var(--ink-mute); margin-right: 4px; }
+.section-nav a { text-decoration: none; color: var(--ink-soft); }
+.section-nav a:hover { color: var(--accent-deep); }
+/* SECTION-NAV-CSS:END */
+</style>
+<style>
+/* ---------- Home-only ---------- */
+.dateline {
+  font-family: var(--sans);
+  font-size: 11.5px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 20px 0 14px;
+  border-bottom: 1px solid var(--rule-soft);
+  margin-bottom: clamp(30px, 4vw, 56px);
+}
+.dateline .date-main { color: var(--ink); }
+.dateline .weather {
+  display: flex; gap: 22px;
+  color: var(--ink-mute);
+}
+
+/* Today row */
+.today-label {
+  display: flex;
+  align-items: baseline;
+  gap: 18px;
+  margin: 0 0 clamp(18px, 2vw, 28px);
+}
+.today-label .greeting {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(22px, 2.4vw, 30px);
+  color: var(--ink);
+  margin: 0;
+  font-weight: 400;
+}
+.today-label .greeting em { font-style: normal; color: var(--accent-deep); }
+.today-label .note {
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  margin-left: auto;
+}
+
+/* Featured — cover (default): full-bleed photo, headline below */
+.featured {
+  display: grid;
+  gap: clamp(20px, 2.4vw, 34px);
+  padding-bottom: clamp(36px, 4.4vw, 60px);
+  border-bottom: 1px solid var(--rule-soft);
+}
+.featured .photo { aspect-ratio: 16/9; }
+.featured .headline { font-size: clamp(38px, 5.4vw, 72px); }
+.featured .dek { font-size: clamp(17px, 1.5vw, 21px); max-width: 56ch; }
+.featured .featured-text { max-width: 820px; }
+.featured-meta {
+  display: flex; justify-content: space-between; align-items: baseline;
+  gap: 20px; flex-wrap: wrap;
+}
+
+/* Featured — broadsheet: two columns, photo left */
+html[data-featured="broadsheet"] .featured {
+  grid-template-columns: 1.1fr 1fr;
+  align-items: start;
+}
+html[data-featured="broadsheet"] .featured .photo { aspect-ratio: 4/5; }
+html[data-featured="broadsheet"] .featured .headline { font-size: clamp(32px, 3.8vw, 56px); }
+html[data-featured="broadsheet"] .featured .featured-text { padding-top: 6px; }
+
+/* Featured — restrained: small photo, text-first */
+html[data-featured="restrained"] .featured { grid-template-columns: 1fr; }
+html[data-featured="restrained"] .featured .photo {
+  aspect-ratio: 3/2;
+  max-width: 560px;
+  order: 2;
+}
+html[data-featured="restrained"] .featured .headline { font-size: clamp(32px, 4.2vw, 56px); }
+
+/* Two secondary stories side-by-side */
+.two-up {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(28px, 3.5vw, 60px);
+  padding: clamp(30px, 4vw, 56px) 0;
+  border-bottom: 1px solid var(--rule-soft);
+}
+.story-card .photo { aspect-ratio: 3/2; margin-bottom: 18px; }
+.story-card .headline { font-size: clamp(22px, 2.2vw, 32px); }
+.story-card .dek { font-size: 16px; }
+.story-card .headline a:hover { color: var(--accent-deep); }
+
+/* Yesterday — three-up smaller */
+.yesterday {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(24px, 3vw, 44px);
+  padding: clamp(20px, 2.6vw, 36px) 0 clamp(30px, 4vw, 56px);
+}
+.yesterday .story-card .photo { aspect-ratio: 4/3; }
+.yesterday .headline { font-size: clamp(19px, 1.7vw, 24px); }
+.yesterday .dek { font-size: 15px; color: var(--ink-mute); }
+
+/* Mobile */
+@media (max-width: 820px) {
+  .two-up, .yesterday { grid-template-columns: 1fr; }
+  html[data-featured="broadsheet"] .featured { grid-template-columns: 1fr; }
+  .dateline { flex-direction: column; gap: 4px; align-items: flex-start; }
+  .dateline .weather { gap: 14px; }
+  .today-label { flex-wrap: wrap; }
+  .featured .dek,
+  .story-card .dek {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 6;
+    overflow: hidden;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- Masthead -->
+<header class="masthead" data-screen-label="home-masthead">
+  <div class="masthead-inner">
+    <div class="masthead-utility">
+      <div class="issue">
+        <span>Thursday, December&nbsp;10, 2026</span>
+        <span>No.&nbsp;582</span>
+      </div>
+      <div><a href="signup.html">Subscribe →</a></div>
+    </div>
+
+    <div class="masthead-rule masthead-rule--thin"></div>
+
+    <div class="wordmark-wrap">
+      <h1 class="wordmark">Upl<span class="sun" aria-hidden="true"></span>ft</h1>
+      <p class="tagline">Six good things, every morning.</p>
+    </div>
+
+    <div class="masthead-rule"></div>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html" aria-current="page">Today</a>
+      <a href="feed.html">Feed</a>
+      <a href="archive.html">Archive</a>
+      <a href="about.html">About</a>
+      <a href="signup.html">Subscribe</a>
+    </nav>
+  <!-- SECTION-NAV:START (generated by scripts/inject-section-nav.mjs — do not hand-edit) -->
+  <nav class="section-nav" aria-label="Sections">
+    <div class="section-nav-inner">
+      <span class="label">Sections</span>
+      <a href="editions/quiet-kindness/index.html">Quiet Kindness</a>
+      <a href="editions/small-wonders/index.html">Small Wonders</a>
+      <a href="editions/everyday-joy/index.html">Everyday Joy</a>
+      <a href="editions/nature/index.html">Nature</a>
+      <a href="editions/science-medicine/index.html">Science &amp; Medicine</a>
+      <a href="editions/global-progress/index.html">Global Progress</a>
+      <a href="editions/coming-together/index.html">Coming Together</a>
+      <a href="editions/open-hands/index.html">Open Hands</a>
+      <a href="editions/human-spirit/index.html">Human Spirit</a>
+    </div>
+  </nav>
+  <!-- SECTION-NAV:END -->
+  </div>
+</header>
+
+<!-- Dateline strip -->
+<main class="page" data-screen-label="home">
+  <div class="dateline">
+    <div class="date-main">Issued daily at dawn, wherever you are reading.</div>
+    <div class="weather">
+      <span>Filed from 3 continents today</span>
+      <span>Edition 582</span>
+    </div>
+  </div>
+
+  <!-- Today -->
+  <section aria-labelledby="today-h">
+    <div class="today-label">
+      <h2 id="today-h" class="greeting">Today, <em>six good things.</em></h2>
+      <span class="note">3 min read &middot; 587 words</span>
+    </div>
+
+    <!-- Featured / lead -->
+    <article class="featured">
+      <a class="photo" href="https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red" aria-label="Read: The Arabian oryx is no longer a threatened species.">
+        <img
+          src="https://images.unsplash.com/photo-1784885360999-d84eebf43144?w=1600&amp;q=80&amp;auto=format&amp;fit=crop"
+          alt="A white Arabian oryx with long straight ringed horns grazing on sparse grass among desert scrub and sand dunes"
+          loading="eager"
+          onerror="this.parentElement.classList.add('photo--placeholder'); this.parentElement.setAttribute('data-label','Arabian Peninsula &mdash; IUCN, December 3 2026'); this.remove();" />
+      </a>
+      <div class="featured-text">
+        <span class="kicker">Nature &middot; Arabian Peninsula</span>
+        <h2 class="headline"><a href="https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red">The Arabian oryx is no longer a threatened species.</a></h2>
+        <p class="dek">The IUCN's Red List update on 3 December moved the Arabian oryx from Vulnerable to Near Threatened, lifting it clear of the threatened categories altogether; the animal was extinct in the wild in the 1970s. More than 1,200 mature oryx now live wild across Saudi Arabia, Oman, the United Arab Emirates and Israel, all descended from captive herds, and the species had already climbed from Endangered to Vulnerable in 2011. The same update moved the sei whale from Endangered to Vulnerable, with the global population put at about 45,000 mature animals against roughly 15,000 in the mid-1970s.</p>
+        <div class="featured-meta">
+          <div class="byline">
+            Reported by <strong style="font-weight:500">IUCN</strong>
+            <span class="dot">&middot;</span> Photograph by Pauline Bernfeld
+          </div>
+          <a href="https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red" style="font-family:var(--sans); font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:var(--accent-deep); text-decoration:none;">Read the story &rarr;</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Two secondary -->
+    <div class="two-up">
+      <article class="story-card">
+        <a class="photo" href="https://www.timeout.com/uk/news/stonehenge-wedding-venue-first-time-2027-120726" aria-label="Read: Stonehenge will hold its first legal weddings next year.">
+        <img
+          src="https://images.unsplash.com/photo-1775832684405-fd50e29b80d6?w=1200&amp;q=80&amp;auto=format&amp;fit=crop"
+          alt="The Stonehenge circle in silhouette against an orange sky, the sun setting between two of the standing stones"
+          loading="lazy"
+          onerror="this.parentElement.classList.add('photo--placeholder'); this.parentElement.setAttribute('data-label','Stonehenge, England &mdash; Time Out, December 7 2026'); this.remove();" />
+      </a>
+        <span class="kicker">Everyday Joy &middot; Stonehenge, Wiltshire, England</span>
+        <h3 class="headline"><a href="https://www.timeout.com/uk/news/stonehenge-wedding-venue-first-time-2027-120726">Stonehenge will hold its first legal weddings next year.</a></h3>
+        <p class="dek">English Heritage has been licensed to hold civil marriage ceremonies inside the stone circle, which is normally roped off, and couples will be able to put Stonehenge on the certificate. Four Saturdays are on offer in 2027 &mdash; 22 May, 3 July, 14 August and 11 September &mdash; with ceremonies held after the site closes, so the party has the stones to itself as the sun goes down. The package costs &pound;12,495 plus VAT, bookings open on 1 January, and English Heritage says the fees go towards conservation across the sites it looks after.</p>
+        <div class="byline">
+          <strong style="font-weight:500">Time Out</strong>
+            <span class="dot">&middot;</span> Photograph by Howard Walsh
+        </div>
+      </article>
+
+      <article class="story-card">
+        <a class="photo" href="https://thebetterindia.com/sustainability/gujarat-anganwadi-greenbanana-industrial-waste-sustainable-construction-12874029" aria-label="Read: A village childcare centre has been rebuilt out of factory waste.">
+        <img
+          src="https://images.unsplash.com/photo-1692269725836-fbd72e98883f?w=1200&amp;q=80&amp;auto=format&amp;fit=crop"
+          alt="Young children in blue checked school uniforms sitting at wooden desks in a village classroom in India, a Hindi fruit chart on the wall behind them"
+          loading="lazy"
+          onerror="this.parentElement.classList.add('photo--placeholder'); this.parentElement.setAttribute('data-label','Vansda, Gujarat, India &mdash; The Better India, December 7 2026'); this.remove();" />
+      </a>
+        <span class="kicker">Quiet Kindness &middot; Vansda, Gujarat, India</span>
+        <h3 class="headline"><a href="https://thebetterindia.com/sustainability/gujarat-anganwadi-greenbanana-industrial-waste-sustainable-construction-12874029">A village childcare centre has been rebuilt out of factory waste.</a></h3>
+        <p class="dek">The anganwadi in Vansda, in Gujarat's Navsari district, had a leaking roof and a sunken floor; it has been replaced with a building made from 3,050 kg of spent foundry sand and waste plastic pressed into composite panels. The social enterprise GreenBanana made it as two factory-built modules, bolted together on site in four hours rather than mortared, with a clerestory roof for daylight, washable walls, and windows and basins set at child height. In its first month the centre saw more than 25 children, 30 women and 20 adolescent girls, with attendance up about a fifth, and the team reckons it avoided some 6,000 kg of cement.</p>
+        <div class="byline">
+          <strong style="font-weight:500">The Better India</strong>
+            <span class="dot">&middot;</span> Photograph by Swastik Arora
+        </div>
+      </article>
+    </div>
+
+    <!-- More today &mdash; 3 smaller cards -->
+    <div class="yesterday" style="border-top:1px solid var(--rule-soft); padding-top: clamp(28px, 3.4vw, 48px);">
+      <article class="story-card">
+        <a class="photo" href="https://www.upi.com/Odd_News/2026/12/09/canada-Airdrie-alberta-squirrels-christmas-lights/6211796839210/" aria-label="Read: Squirrels have been pulling the bulbs off an Alberta light festival.">
+        <img
+          src="https://images.unsplash.com/photo-1672851980967-c22db054dff0?w=1000&amp;q=80&amp;auto=format&amp;fit=crop"
+          alt="A red squirrel sitting on a bank of deep snow beside a chain-link fence, holding something small in its front paws"
+          loading="lazy"
+          onerror="this.parentElement.classList.add('photo--placeholder'); this.parentElement.setAttribute('data-label','Airdrie, Alberta, Canada &mdash; UPI, December 9 2026'); this.remove();" />
+      </a>
+        <span class="kicker">Small Wonders &middot; Airdrie, Alberta, Canada</span>
+        <h3 class="headline"><a href="https://www.upi.com/Odd_News/2026/12/09/canada-Airdrie-alberta-squirrels-christmas-lights/6211796839210/">Squirrels have been pulling the bulbs off an Alberta light festival.</a></h3>
+        <p class="dek">Volunteers setting up the Airdrie Festival of Lights found bulbs missing from about 15 trees before the 1 December opening, some strands stripped bare and the wiring chewed through. Children were the first suspects until crews in bucket trucks saw how high up the damage went; Stephanie Preston, a psychologist at the University of Michigan, reckons the squirrels took the bulbs for acorns and buried them. The society has spent more than $1,000 replacing about a third of the lights, and now leaves the repaired strands on day and night so the animals stop reading them as food.</p>
+        <div class="byline">
+          <strong style="font-weight:500">UPI</strong>
+            <span class="dot">&middot;</span> Photograph by A K
+        </div>
+      </article>
+
+      <article class="story-card">
+        <a class="photo" href="https://medicalxpress.com/news/2026-12-spinal-cord-people-paralysis-legs.html" aria-label="Read: Forty-seven people with complete spinal injuries moved their legs on command.">
+        <img
+          src="https://images.unsplash.com/photo-1746806942507-a7e93fdd6dd4?w=1000&amp;q=80&amp;auto=format&amp;fit=crop"
+          alt="A nurse's hands supporting a patient's bandaged lower legs on a treatment table in a clinic"
+          loading="lazy"
+          onerror="this.parentElement.classList.add('photo--placeholder'); this.parentElement.setAttribute('data-label','New Jersey, United States &mdash; Medical Xpress, December 9 2026'); this.remove();" />
+      </a>
+        <span class="kicker">Science &amp; Medicine &middot; New Jersey, United States</span>
+        <h3 class="headline"><a href="https://medicalxpress.com/news/2026-12-spinal-cord-people-paralysis-legs.html">Forty-seven people with complete spinal injuries moved their legs on command.</a></h3>
+        <p class="dek">Every one of 47 participants in a Kessler Foundation study, all of them classified as motor-complete after spinal cord injury, was able to move their legs voluntarily while implanted electrodes delivered continuous epidural stimulation. The current was too weak to produce movement on its own, which points to pathways for voluntary movement surviving injuries long written off; the group ranged from 20 to 61 years old and from six months to 38 years past injury. The work is published in PNAS, lasting functional gains are not yet shown, and a companion report describes the same effect in one man using electrodes on the skin rather than under it.</p>
+        <div class="byline">
+          <strong style="font-weight:500">Medical Xpress</strong>
+            <span class="dot">&middot;</span> Photograph by Judy Beth Morris
+        </div>
+      </article>
+
+      <article class="story-card">
+        <a class="photo" href="https://news.un.org/en/story/2026/12/1168940" aria-label="Read: Two thirds of Indonesians living with HIV are now on treatment.">
+        <img
+          src="https://images.unsplash.com/photo-1563213126-a4273aed2016?w=1000&amp;q=80&amp;auto=format&amp;fit=crop"
+          alt="A hand lifting a white tablet from a clear seven-day pill organiser on a dark table, a blister pack beside it"
+          loading="lazy"
+          onerror="this.parentElement.classList.add('photo--placeholder'); this.parentElement.setAttribute('data-label','Indonesia &mdash; UN News, December 5 2026'); this.remove();" />
+      </a>
+        <span class="kicker">Global Progress &middot; Indonesia</span>
+        <h3 class="headline"><a href="https://news.un.org/en/story/2026/12/1168940">Two thirds of Indonesians living with HIV are now on treatment.</a></h3>
+        <p class="dek">Health ministry figures put treatment coverage at 66 per cent in October, up from 45 per cent at the end of 2023 &mdash; about seven percentage points a year, against one or two a year through the decade before. Peer workers tracing people who had stopped treatment brought roughly 50,000 of them back, and community-led monitoring now runs in 22 provinces with more than 900 volunteers. About 560,000 Indonesians live with HIV; the global target is 95 per cent coverage by 2030.</p>
+        <div class="byline">
+          <strong style="font-weight:500">UN News</strong>
+            <span class="dot">&middot;</span> Photograph by Laurynas Me
+        </div>
+      </article>
+    </div>
+
+  </section>
+
+  <!-- Yesterday -->
+  <section aria-labelledby="yesterday-h">
+    <div class="section-label"><span id="yesterday-h">Wednesday &middot; December 9</span></div>
+
+    <div class="yesterday">
+      <article class="story-card">
+        <a class="photo" href="issues/2026-12-09.html" aria-label="Read: Twenty-seven otters are now living along Seoul&#x27;s Han River.">
+          <img
+            src="https://images.unsplash.com/photo-1788207175492-53a57a451693?w=1000&amp;q=80&amp;auto=format&amp;fit=crop"
+            alt="A brown otter swimming through a shallow, stony river with its head and back above the surface"
+            loading="lazy"
+            onerror="this.parentElement.classList.add('photo--placeholder'); this.parentElement.setAttribute('data-label','Seoul, South Korea &mdash; Mongabay, December 8 2026'); this.remove();" />
+        </a>
+        <span class="kicker">Nature &middot; Seoul, South Korea</span>
+        <h3 class="headline"><a href="issues/2026-12-09.html">Twenty-seven otters are now living along Seoul&#x27;s Han River.</a></h3>
+        <p class="dek">A national census found 27 Eurasian otters, up from 15 in 2022 and one in 2016.</p>
+      </article>
+
+      <article class="story-card">
+        <a class="photo" href="issues/2026-12-09.html" aria-label="Read: Wild seabream can tell two divers apart even in matching gear.">
+          <img
+            src="https://images.unsplash.com/photo-1557912411-d290dd5aa824?w=1000&amp;q=80&amp;auto=format&amp;fit=crop"
+            alt="A scuba diver on a pale sandy seabed closely surrounded by silvery fish in clear blue water"
+            loading="lazy"
+            onerror="this.parentElement.classList.add('photo--placeholder'); this.parentElement.setAttribute('data-label','Corsica, France &mdash; Phys.org, December 8 2026'); this.remove();" />
+        </a>
+        <span class="kicker">Small Wonders &middot; Corsica, France</span>
+        <h3 class="headline"><a href="issues/2026-12-09.html">Wild seabream can tell two divers apart even in matching gear.</a></h3>
+        <p class="dek">Across 1,568 recorded choices, the fish relearned the pair from face, hair or posture alone.</p>
+      </article>
+
+      <article class="story-card">
+        <a class="photo" href="issues/2026-12-09.html" aria-label="Read: Neighbours paid to pave the road so a mother could reach the bus stop.">
+          <img
+            src="https://images.unsplash.com/photo-1784454936095-28042e9b1652?w=1000&amp;q=80&amp;auto=format&amp;fit=crop"
+            alt="A red road roller compacting a strip of freshly laid black asphalt beside a green verge"
+            loading="lazy"
+            onerror="this.parentElement.classList.add('photo--placeholder'); this.parentElement.setAttribute('data-label','Lakeway, Texas, United States &mdash; KVUE, December 5 2026'); this.remove();" />
+        </a>
+        <span class="kicker">Quiet Kindness &middot; Lakeway, Texas, United States</span>
+        <h3 class="headline"><a href="issues/2026-12-09.html">Neighbours paid to pave the road so a mother could reach the bus stop.</a></h3>
+        <p class="dek">About $20,000 of their own money, a crew, and a day&#x27;s work on an unpaved county road.</p>
+      </article>
+    </div>
+
+  </section>
+
+  <!-- Signup -->
+  <section class="signup-inline" aria-labelledby="signup-h">
+    <div class="hairline" style="margin-bottom: clamp(40px, 5vw, 72px);"></div>
+    <h2 id="signup-h">One email a day. Six good things.</h2>
+    <p>Arrives at 7:00 AM Pacific, every morning. No tracking pixels, no sponsor reads, no unsubscribe friction.</p>
+    <form class="signup-form" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Thanks →';">
+      <input type="email" placeholder="your@email.com" required aria-label="Email address" />
+      <button type="submit">Subscribe →</button>
+    </form>
+    <div class="signup-meta">18,420 readers · Free forever</div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="foot">
+  <div class="foot-inner">
+    <div>© 2026 Uplift Daily · A small, independent paper</div>
+    <div class="foot-links">
+      <a href="archive.html">Archive</a>
+      <a href="about.html">About</a>
+      <a href="about.html#principles">Principles</a>
+      <a href="mailto:hello@uplift.daily">hello@uplift.daily</a>
+      <a href="signup.html">Subscribe</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Tweaks panel -->
+<aside class="tweaks-panel" id="tweaks-panel" aria-label="Design tweaks">
+  <button class="tweaks-close" aria-label="Close tweaks">×</button>
+  <h3>Tweaks</h3>
+
+  <div class="tweaks-group">
+    <label>Palette</label>
+    <div class="tweaks-opts">
+      <button data-key="palette" data-value="paper">Paper</button>
+      <button data-key="palette" data-value="ivory">Ivory</button>
+      <button data-key="palette" data-value="cool">Cool</button>
+      <button data-key="palette" data-value="dark">Evening</button>
+    </div>
+  </div>
+
+  <div class="tweaks-group">
+    <label>Wordmark</label>
+    <div class="tweaks-opts">
+      <button data-key="mark" data-value="masthead">Masthead</button>
+      <button data-key="mark" data-value="quiet">Quiet</button>
+    </div>
+  </div>
+
+  <div class="tweaks-group">
+    <label>Lead story</label>
+    <div class="tweaks-opts">
+      <button data-key="featured" data-value="cover">Cover</button>
+      <button data-key="featured" data-value="broadsheet">Broadsheet</button>
+      <button data-key="featured" data-value="restrained">Restrained</button>
+    </div>
+  </div>
+</aside>
+
+<script>
+// Shared tweak logic for Uplift — palette + wordmark + featured layout.
+(function () {
+  const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
+    "palette": "paper",
+    "mark": "masthead",
+    "featured": "cover"
+  }/*EDITMODE-END*/;
+
+  const STORAGE_KEY = "uplift.tweaks";
+
+  function readStored() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return {};
+      return JSON.parse(raw);
+    } catch (e) { return {}; }
+  }
+  function writeStored(state) {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+  }
+
+  const state = Object.assign({}, TWEAK_DEFAULTS, readStored());
+
+  function apply() {
+    const html = document.documentElement;
+    html.setAttribute("data-palette", state.palette);
+    html.setAttribute("data-mark", state.mark);
+    html.setAttribute("data-featured", state.featured);
+    // reflect on tweak panel buttons if present
+    document.querySelectorAll(".tweaks-opts button").forEach((b) => {
+      const k = b.dataset.key; const v = b.dataset.value;
+      if (k && v) b.setAttribute("aria-pressed", state[k] === v ? "true" : "false");
+    });
+  }
+
+  function set(key, value) {
+    state[key] = value;
+    writeStored(state);
+    apply();
+    try {
+      window.parent.postMessage({
+        type: "__edit_mode_set_keys",
+        edits: { [key]: value }
+      }, "*");
+    } catch (e) {}
+  }
+
+  // Apply immediately on script load
+  apply();
+
+  // Edit-mode integration — listener first, then announce
+  function openPanel() {
+    const p = document.getElementById("tweaks-panel");
+    if (p) p.classList.add("is-open");
+  }
+  function closePanel() {
+    const p = document.getElementById("tweaks-panel");
+    if (p) p.classList.remove("is-open");
+  }
+
+  window.addEventListener("message", (e) => {
+    const d = e.data;
+    if (!d || typeof d !== "object") return;
+    if (d.type === "__activate_edit_mode") openPanel();
+    if (d.type === "__deactivate_edit_mode") closePanel();
+  });
+
+  // Wire up buttons once DOM ready
+  function wire() {
+    document.querySelectorAll(".tweaks-opts button").forEach((b) => {
+      b.addEventListener("click", () => set(b.dataset.key, b.dataset.value));
+    });
+    const closeBtn = document.querySelector(".tweaks-close");
+    if (closeBtn) closeBtn.addEventListener("click", closePanel);
+    apply();
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", wire);
+  } else {
+    wire();
+  }
+
+  try {
+    window.parent.postMessage({ type: "__edit_mode_available" }, "*");
+  } catch (e) {}
+
+  window.UpliftTweaks = { set, state };
+})();
+
+</script>
+</body>
+</html>

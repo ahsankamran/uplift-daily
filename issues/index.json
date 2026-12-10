@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-10",
+    "slug": "2026-12-10",
+    "edition": 582,
+    "stories": [
+      {
+        "cat": "Nature",
+        "place": "Arabian Peninsula",
+        "head": "The Arabian oryx is no longer a threatened species.",
+        "src": "IUCN",
+        "url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red",
+        "img": "https://images.unsplash.com/photo-1784885360999-d84eebf43144?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Everyday Joy",
+        "place": "Stonehenge, Wiltshire, England",
+        "head": "Stonehenge will hold its first legal weddings next year.",
+        "src": "Time Out",
+        "url": "https://www.timeout.com/uk/news/stonehenge-wedding-venue-first-time-2027-120726",
+        "img": "https://images.unsplash.com/photo-1775832684405-fd50e29b80d6?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Quiet Kindness",
+        "place": "Vansda, Gujarat, India",
+        "head": "A village childcare centre has been rebuilt out of factory waste.",
+        "src": "The Better India",
+        "url": "https://thebetterindia.com/sustainability/gujarat-anganwadi-greenbanana-industrial-waste-sustainable-construction-12874029",
+        "img": "https://images.unsplash.com/photo-1692269725836-fbd72e98883f?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Small Wonders",
+        "place": "Airdrie, Alberta, Canada",
+        "head": "Squirrels have been pulling the bulbs off an Alberta light festival.",
+        "src": "UPI",
+        "url": "https://www.upi.com/Odd_News/2026/12/09/canada-Airdrie-alberta-squirrels-christmas-lights/6211796839210/",
+        "img": "https://images.unsplash.com/photo-1672851980967-c22db054dff0?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Science & Medicine",
+        "place": "New Jersey, United States",
+        "head": "Forty-seven people with complete spinal injuries moved their legs on command.",
+        "src": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-spinal-cord-people-paralysis-legs.html",
+        "img": "https://images.unsplash.com/photo-1746806942507-a7e93fdd6dd4?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Global Progress",
+        "place": "Indonesia",
+        "head": "Two thirds of Indonesians living with HIV are now on treatment.",
+        "src": "UN News",
+        "url": "https://news.un.org/en/story/2026/12/1168940",
+        "img": "https://images.unsplash.com/photo-1563213126-a4273aed2016?w=1600&q=80&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "slug": "2026-12-09",
     "edition": 581,
