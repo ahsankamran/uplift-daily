@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-10",
+    "cat": "Human Spirit",
+    "place": "Liangshan, Sichuan, China",
+    "head": "A Shanghai programmer has spent seven years teaching at a village school in the Sichuan mountains.",
+    "summary": "Daqiu, a 40-year-old volunteer teacher, has taught since 2019 at a primary school in Liangshan Yi autonomous prefecture, in the mountains of Sichuan province in southwest China, where he leads 35 classes a week of about 40 minutes each. He was born in Shanghai and studied computer science at Wuhan University, and gave up a programmer's salary for a school with only a handful of teachers; he covers maths, arts and crafts, music, sport and dance, runs morning reading and after-school homework help, repairs the desks and chairs, and has put 200,000 yuan, about $30,000, of his own money into the school. A video Xinhua posted in late November of him performing a folk song he wrote with his pupils has drawn more than 1.2 million likes, and he says he is staying: \"Shanghai does not lack programmers, but the children in the mountains need teachers.\"",
+    "src": "South China Morning Post",
+    "url": "https://www.scmp.com/news/people-culture/china-personalities/article/3376997/mountain-children-need-teachers-ex-china-programmer-praised-teaching-rural-village",
+    "img": "https://images.unsplash.com/photo-1590339269539-3090ed695d46?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Mr. Hickmott, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-09",
     "cat": "Human Spirit",
     "place": "Rajnagar, Bangladesh",
