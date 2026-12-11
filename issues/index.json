@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-11",
+    "slug": "2026-12-11",
+    "edition": 583,
+    "stories": [
+      {
+        "cat": "Nature",
+        "place": "Western Serengeti, Tanzania",
+        "head": "Tanzania's rarest monkey has turned up alive in the western Serengeti.",
+        "src": "Mongabay",
+        "url": "https://news.mongabay.com/short-article/2026/12/feared-nearly-extinct-rare-patas-monkeys-spotted-again-in-western-serengeti/",
+        "img": "https://images.unsplash.com/photo-1793971865421-d1591e2a39e7?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Quiet Kindness",
+        "place": "Lithuania",
+        "head": "Lithuanians bought three forests between them so nobody could cut them.",
+        "src": "LRT",
+        "url": "https://www.lrt.lt/en/news-in-english/19/3137358/lithuanian-activists-buy-up-forests-to-save-trees",
+        "img": "https://images.unsplash.com/photo-1631218156480-fe2f86d85882?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Everyday Joy",
+        "place": "Canada",
+        "head": "A Canadian put together a 4,784-piece Lego Star Destroyer in five hours.",
+        "src": "UPI",
+        "url": "https://www.upi.com/Odd_News/2026/12/10/canada-guinness-world-records-star-wars-lego-star-destroyer/1851796919349/",
+        "img": "https://images.unsplash.com/photo-1704613268537-c05ea8a78e76?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Small Wonders",
+        "place": "Perge, Türkiye",
+        "head": "A marble woman has come up from under a Roman bath house.",
+        "src": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/this-ancient-city-was-once-the-sculpture-capital-of-the-roman-empire-archaeologists-excavating-its-ruins-just-discovered-a-life-size-statue-of-a-mysterious-woman-180989989/",
+        "img": "https://images.unsplash.com/photo-1794550226107-fd85b43ca36b?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Science & Medicine",
+        "place": "Vienna, Austria",
+        "head": "A breast cancer drug shrank tumours that had reached the brain.",
+        "src": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-drug-brain-tumors-her2-patients.html",
+        "img": "https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Global Progress",
+        "place": "Worldwide",
+        "head": "Cleaner water and better sanitation have saved 3.8 million lives since 2000.",
+        "src": "CIDRAP",
+        "url": "https://www.cidrap.umn.edu/public-health/who-improvements-water-sanitation-and-hygiene-saved-nearly-4-million-lives-2000-2023",
+        "img": "https://images.unsplash.com/photo-1780504863009-74f20fbf9e7c?w=1600&q=80&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "slug": "2026-12-10",
     "edition": 582,
