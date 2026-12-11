@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-11",
+    "cat": "Coming Together",
+    "place": "Porana, Italy",
+    "head": "Six bells cast in 1885 rang out over Porana again after neighbours paid the €20,000 bill.",
+    "summary": "The six bronze bells of the church of San Crispino, cast in Vercelli in 1885, rang out over the Lombard hamlet of Porana on 8 December, five weeks after they were lifted out of a bell tower whose supporting frames had become dangerously unsound. Friends, relatives and residents of Porana and the neighbouring villages of Pizzale, Lungavilla and Pancarana answered an appeal from the parish and the Associazione Porana Eventi and covered the €20,000 job, begun after Angelo Bianchi, who had looked after the church for sixty years, died in November. The firm EFB Automazioni rebuilt all six supporting frames and added a face to the tower clock, which had been chiming the hours without one, and the collection is still open to pay for the last stage of the work.",
+    "src": "VogheraNews",
+    "url": "https://www.vogheranews.it/wp/2026/12/pizzale-10-12-2026-tornano-rintocchi-delle-storiche-campane-di-porana-inaugurato-anche-il-nuovo-orologio-memoria-di-angelo-bianchi/",
+    "img": "https://images.unsplash.com/photo-1648027192203-86322a3e125b?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Marquise de Photographie, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-10",
     "cat": "Coming Together",
     "place": "Southport, United Kingdom",
