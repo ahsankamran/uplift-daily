@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-11",
+    "cat": "Human Spirit",
+    "place": "Pallippuram, Kerala, India",
+    "head": "A former teacher in Kerala spent a year looking for the owner of a gold bracelet he found.",
+    "summary": "M Nissaruddin picked up an envelope containing a gold bracelet on Chathanpara Road at Pallippuram, near Thiruvananthapuram, and spent the next year trying to find whoever had dropped it. He and his children posted appeals in WhatsApp groups and put up posters carrying his phone number along the roads near the spot, including one at the place the envelope had fallen. A woman named Ansiya, from nearby Chattampara, saw that poster in early December and sent him a photograph of herself wearing the bracelet, and he and his children went to her house to hand it back.",
+    "src": "Onmanorama",
+    "url": "https://www.onmanorama.com/news/kerala/2026/12/10/whatsapp-posts-posters-former-teacher-tracks-down-owner-of-gold-bracelet-after-year-long-search.html",
+    "img": "https://images.unsplash.com/photo-1728381031272-ba3f537feadd?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Sanjay Jain, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-10",
     "cat": "Human Spirit",
     "place": "Liangshan, Sichuan, China",
