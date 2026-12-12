@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-12",
+    "cat": "Open Hands",
+    "place": "Paris, France",
+    "head": "Rockstar has given France's national library the never-published design archive behind Grand Theft Auto VI.",
+    "summary": "Rockstar Games handed the Bibliothèque nationale de France a hard drive of internal material from the making of Grand Theft Auto VI at a ceremony in Paris on 3 December. The studio's own teams assembled the collection, grouping texts and images by theme across more than eight years of design work, and the BnF's director general, Philippe Lonné, said no studio of that size had given up a game's sketches and working versions before. France has required publishers to deposit finished games since 1992, but the drafts behind them come voluntarily, and researchers can apply to consult these from early 2027.",
+    "src": "Clubic",
+    "url": "https://www.clubic.com/actualite-642934-gta-6-rockstar-bnf-archives-creation-esquisses-chercheurs.html",
+    "img": "https://images.unsplash.com/photo-1792187730341-841c1abef17d?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Tim Photoguy, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-11",
     "cat": "Open Hands",
     "place": "Kalispell, Montana, USA",
