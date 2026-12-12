@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-12",
+    "slug": "2026-12-12",
+    "edition": 584,
+    "stories": [
+      {
+        "cat": "Nature",
+        "place": "Pantanal, Mato Grosso, Brazil",
+        "head": "Brazil has closed the last gap in a jaguar corridor bigger than Belgium.",
+        "src": "Phys.org",
+        "url": "https://phys.org/news/2026-12-brazil-jaguar-reserve-key-wildlife.html",
+        "img": "https://images.unsplash.com/photo-1759427596407-dde4b4bea88d?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Quiet Kindness",
+        "place": "Kemaman River, Malaysia",
+        "head": "The men who once sold terrapin eggs now sit up all night guarding them.",
+        "src": "Mongabay",
+        "url": "https://news.mongabay.com/2026/12/former-egg-collectors-lead-night-patrols-to-save-malaysias-endangered-river-turtles/",
+        "img": "https://images.unsplash.com/photo-1609224632178-208ced8827c4?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Small Wonders",
+        "place": "Konstanz, Germany",
+        "head": "A pigeon that spots a hawk tells the flock simply by looking at it.",
+        "src": "Phys.org",
+        "url": "https://phys.org/news/2026-12-pigeons-predators-faster.html",
+        "img": "https://images.unsplash.com/photo-1776025707448-365246518322?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Everyday Joy",
+        "place": "Burlington, Massachusetts, United States",
+        "head": "A library book has gone back on the shelf 43 years late.",
+        "src": "UPI",
+        "url": "https://www.upi.com/Odd_News/2026/12/11/burlington-public-library-overdue-book/5591797011111/",
+        "img": "https://images.unsplash.com/photo-1777734583722-8259e9f714a6?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Science & Medicine",
+        "place": "Shanghai, China",
+        "head": "Eight people born deaf can hear after a single injection into the ear.",
+        "src": "Hearing Review",
+        "url": "https://hearingreview.com/inside-hearing/research/next-generation-aav-vector-delivers-hearing-gains-in-dfnb9-gene-therapy-trial",
+        "img": "https://images.unsplash.com/photo-1614935151651-0bea6508db6b?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Global Progress",
+        "place": "Kazakhstan",
+        "head": "Tuberculosis deaths in Kazakhstan have halved in five years.",
+        "src": "Qazinform",
+        "url": "https://qazinform.com/news/tb-mortality-in-kazakhstan-halves-over-last-five-years-5c4197",
+        "img": "https://images.unsplash.com/photo-1616012480717-fd9867059ca0?w=1600&q=80&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "slug": "2026-12-11",
     "edition": 583,
