@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-12",
+    "cat": "Human Spirit",
+    "place": "Jeonju, South Korea",
+    "head": "A delivery rider stopped in a downpour to clear a blocked storm drain, and Jeonju is now looking for him.",
+    "summary": "Rain was pooling across the road at an intersection on Ogong-ro in Jeonju's Deokjin district on 5 December when a delivery rider parked his motorbike at about 1.50pm and went to work on a storm drain sealed shut by fallen leaves. He swept the grate with a branch he picked up nearby, then lifted out the packed clumps of leaves with his bare hands, and the standing water drained away; a driver waiting at the lights filmed it. Jeonju has posted the video on its official account and asked anyone who recognises the rider to call the city's mobile-workers support line, because it wants to thank him.",
+    "src": "Segye Ilbo",
+    "url": "https://www.segye.com/newsView/20261210510359",
+    "img": "https://images.unsplash.com/photo-1789018944661-3592583cee58?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Matthew Larsen, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-11",
     "cat": "Human Spirit",
     "place": "Pallippuram, Kerala, India",
