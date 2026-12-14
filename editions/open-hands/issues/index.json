@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-14",
+    "cat": "Open Hands",
+    "place": "Lake of Bays, Ontario, Canada",
+    "head": "A family has given away 45 acres of Muskoka lakeshore to keep it undeveloped.",
+    "summary": "Rita, David, Elizabeth and Ryan Currie have donated 45 acres on Rebecca Lake, in the Township of Lake of Bays, Ontario, to Muskoka Conservancy, which will hold the land permanently as the Rebecca Lake Narrows Nature Reserve. Rita Currie said the family had long wanted the property kept in its natural state and gave it outright so that intention would outlast them; the parcel carries about 1,800 feet of undeveloped shoreline, an endangered black ash swamp, fish spawning and nursery habitat, and a corridor used by moose, deer, bears and wolves. The conservancy now stewards 63 protected areas totalling more than 6,700 acres, roughly 1,100 acres of wetland and some 87,800 feet of natural shoreline, and the Rebecca Lake land is off the development market for good.",
+    "src": "My Muskoka Now",
+    "url": "https://www.mymuskokanow.com/151894/news/fish-wildlife/local-family-donates-45-acres-in-lake-of-bays-to-muskoka-conservancy/",
+    "img": "https://images.unsplash.com/photo-1572443436913-24f31956477a?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Juan Rojas, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-12",
     "cat": "Open Hands",
     "place": "Paris, France",
