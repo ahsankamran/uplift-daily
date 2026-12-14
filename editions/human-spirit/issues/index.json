@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-14",
+    "cat": "Human Spirit",
+    "place": "Kampung Sadir, Sarawak, Malaysia",
+    "head": "A Bidayuh elder has led more than 1,000 visitors along the forest trails outside Kuching.",
+    "summary": "William @ Andrew Saet, 70, has volunteered as a trail guide at Kampung Sadir, about 20km from Kuching in Sarawak, since 2014, and has now taken more than 1,000 people into the forest around the village. He stops along the path to name what grows there — the fruit that stains lips red, the leaves dried and powdered for skin sores, the shoots boiled into a bath for newborns with jaundice — then lets the walkers pick out the next ones themselves, and they have come from the Netherlands, Poland, Argentina, Switzerland, France and Germany. Researchers from Universiti Malaysia Sarawak and the Sarawak Forest Department are among those he has guided and want to document what he knows; several of the herbs he once picked at the village edge now grow only on steep slopes and deeper in the jungle.",
+    "src": "Bernama",
+    "url": "https://bernama.com/en/news.php?id=2644784",
+    "img": "https://images.unsplash.com/photo-1681632144438-7eb7fddcee81?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Malcom Johnny, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-12",
     "cat": "Human Spirit",
     "place": "Jeonju, South Korea",
