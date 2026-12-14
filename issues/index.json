@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-14",
+    "slug": "2026-12-14",
+    "edition": 585,
+    "stories": [
+      {
+        "cat": "Quiet Kindness",
+        "place": "Rajnagar, Moulvibazar, Bangladesh",
+        "head": "A village in Bangladesh built its own 300-foot bamboo bridge.",
+        "src": "The Daily Star",
+        "url": "https://www.thedailystar.net/news/news/villagers-build-300-foot-bamboo-bridge-bringing-relief-hundreds-moulvibazar-4354781",
+        "img": "https://images.unsplash.com/photo-1778142867112-ac896c976245?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Nature",
+        "place": "Wales",
+        "head": "Otters are back in almost every river in Wales.",
+        "src": "Nation.Cymru",
+        "url": "https://nation.cymru/news/otters-make-a-comeback-across-wales/",
+        "img": "https://images.unsplash.com/photo-1754123601788-6a384a3a1b47?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Small Wonders",
+        "place": "Tasmania, Australia",
+        "head": "Tasmania has written a 27-page plan for one badly behaved seal.",
+        "src": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/neil-the-seal-has-caused-so-much-chaos-in-tasmania-that-the-australian-state-just-released-a-27-page-management-plan-180989995/",
+        "img": "https://images.unsplash.com/photo-1709099227716-398ec2988c75?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Everyday Joy",
+        "place": "Ladakh, India",
+        "head": "Houses in Ladakh hold 20C through the winter on sunlight alone.",
+        "src": "Reasons to be Cheerful",
+        "url": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/",
+        "img": "https://images.unsplash.com/photo-1697364243205-16e18d5bc1f9?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Science & Medicine",
+        "place": "150 centres in 22 countries",
+        "head": "Pills did better than chemotherapy for older patients with mantle cell lymphoma.",
+        "src": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-chemotherapy-free-regimen-outperforms-standard.html",
+        "img": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Global Progress",
+        "place": "Germany",
+        "head": "Renewables covered 59 per cent of Germany's electricity this year.",
+        "src": "Clean Energy Wire",
+        "url": "https://www.cleanenergywire.org/news/renewables-cover-record-59-percent-german-electricity-use-2026",
+        "img": "https://images.unsplash.com/photo-1725911650553-4607c9285537?w=1600&q=80&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "slug": "2026-12-12",
     "edition": 584,
