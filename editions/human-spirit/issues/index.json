@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-16",
+    "cat": "Human Spirit",
+    "place": "Jashore, Bangladesh",
+    "head": "A grain trader in Jashore has spent 25 years planting trees along public roads.",
+    "summary": "Selim Shah Komol, 60, has put more than 5,000 saplings into the roadsides, bazaars and school grounds around Jashore in southwest Bangladesh, starting with 90 mango trees in early 2002. He runs a small grain warehouse at Notunhat bazar and spends about 20,000 taka a year of his own money on the work, sheathing each young tree in old tin or sacking and replanting wherever one dies, which at a single spot he has now done six or seven times. He has applied to the district administration to plant 300 fruit saplings along the road from the Jhikargachha health complex to the Kopotakkho river, after which he says he will stop planting and spend five or six years tending what is already standing.",
+    "src": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/district/nk5ar1u46g",
+    "img": "https://images.unsplash.com/photo-1766859060917-d24e00ea526a?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Fareed Akhyear Chowdhury, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-14",
     "cat": "Human Spirit",
     "place": "Kampung Sadir, Sarawak, Malaysia",
