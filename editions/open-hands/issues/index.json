@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-16",
+    "cat": "Open Hands",
+    "place": "Ticonderoga, New York, USA",
+    "head": "Two brothers have given away the right to develop 147 acres of Adirondack forest.",
+    "summary": "Alvin and Richard Figiel have handed the Adirondack Land Trust a conservation easement over 147 acres of forest in Ticonderoga, New York, land the brothers bought together in 1973 and have now closed to building for good. They keep the title, but what they gave up is the right to develop or subdivide the ground, and Alvin Figiel said the two are glad to know it will remain a natural area. The tract borders the Pharaoh Lake Wilderness and carries part of Riley Brook toward Lake Champlain, widening an unbroken block of forest that black bears, moose and bobcats move through, and the restriction holds against every future owner.",
+    "src": "North Country Public Radio",
+    "url": "https://www.northcountrypublicradio.org/news/story/54364/20261215/conservation-easement-protects-147-acres-in-ticonderoga",
+    "img": "https://images.unsplash.com/photo-1558381750-70d07f5c72b8?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Eva Darron, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-14",
     "cat": "Open Hands",
     "place": "Lake of Bays, Ontario, Canada",
