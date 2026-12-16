@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-16",
+    "slug": "2026-12-16",
+    "edition": 586,
+    "stories": [
+      {
+        "cat": "Nature",
+        "place": "Valmiki Tiger Reserve, Bihar, India",
+        "head": "Bihar's only tiger reserve has gone from ten tigers to fifty-four.",
+        "src": "The Better India",
+        "url": "https://thebetterindia.com/wildlife/valmiki-tiger-reserve-national-recognition-wildlife-conservation-12906880",
+        "img": "https://images.unsplash.com/photo-1782447524479-0e3a60d0b70b?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Quiet Kindness",
+        "place": "Kerala, India",
+        "head": "A grandmother in Kerala has spent ten years teaching children to write in sand.",
+        "src": "The Better India",
+        "url": "https://thebetterindia.com/senior-citizens/kerala-grandmother-indira-amma-teaching-children-sand-12911645",
+        "img": "https://images.unsplash.com/photo-1752344160182-e564e50e25d9?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Small Wonders",
+        "place": "Morteratsch Glacier, Graubünden, Switzerland",
+        "head": "An ice cave 80 metres deep has won landscape photograph of the year.",
+        "src": "RNZ",
+        "url": "https://www.rnz.co.nz/life/culture/the-night-sky-over-milford-sound-shimmering-glaciers-international-landscape-photographer-of-the",
+        "img": "https://images.unsplash.com/photo-1701143917332-4639dbfeaa29?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Everyday Joy",
+        "place": "London, England",
+        "head": "Seven lines of Shakespeare have turned up in a law student's notebook.",
+        "src": "King's College London",
+        "url": "https://www.kcl.ac.uk/news/shakespeare-extracts-from-much-ado-about-nothing-discovered-in-late-16th-century-notebook",
+        "img": "https://images.unsplash.com/photo-1760307837850-13db8b0d94cb?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Science & Medicine",
+        "place": "Luanda, Angola",
+        "head": "Surgeons in Florida operated on patients 11,000 kilometres away in Angola.",
+        "src": "Nature",
+        "url": "https://www.nature.com/articles/s41586-026-11441-3",
+        "img": "https://images.unsplash.com/photo-1776104501583-3c83f2adfc3d?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Global Progress",
+        "place": "New Zealand",
+        "head": "Renewables supplied 96.6 per cent of New Zealand's electricity last quarter.",
+        "src": "Ministry of Business, Innovation & Employment",
+        "url": "https://www.mbie.govt.nz/about/news/renewable-electricity-share-hits-record-high",
+        "img": "https://images.unsplash.com/photo-1755468119478-35982c725342?w=1600&q=80&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "slug": "2026-12-14",
     "edition": 585,
