@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-17",
+    "cat": "Open Hands",
+    "place": "Vashon Island, Washington, USA",
+    "head": "A man with no heirs has given 27 acres of uncut ravine forest to his island's land trust.",
+    "summary": "Michael Tracy, 73, handed 27 acres above Christensen Creek to the Vashon-Maury Island Land Trust in late November, the first land the trust has owned outright rather than held as an easement. Tracy has worked the ravine since 2011, planting roughly 5,000 native conifers, shrubs and groundcovers around a 250-foot Douglas fir he calls Grandfather, reckoned to be the oldest privately owned tree of its kind in King County; loggers abandoned the slope around 1910 when their steam donkey broke down, which is why the big trees are still standing. The trust will run a couple of guided walks a year while Tracy lives out his life in the house there, and hopes the gift anchors a wider protected corridor along the creek.",
+    "src": "Vashon-Maury Island Beachcomber",
+    "url": "https://www.vashonbeachcomber.com/2026/12/16/the-gift-of-a-lifetime-islander-donates-27-acres-to-the-land-trust/",
+    "img": "https://images.unsplash.com/photo-1776552040953-d81f4ef59ac3?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Renée Nicole, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-16",
     "cat": "Open Hands",
     "place": "Ticonderoga, New York, USA",
