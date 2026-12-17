@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-17",
+    "slug": "2026-12-17",
+    "edition": 587,
+    "stories": [
+      {
+        "cat": "Global Progress",
+        "place": "Bhutan",
+        "head": "Bhutan has been certified free of malaria.",
+        "src": "UN News",
+        "url": "https://news.un.org/en/story/2026/12/1169011",
+        "img": "https://images.unsplash.com/photo-1742539327294-a050227d15b7?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Nature",
+        "place": "Ontonagon County, Michigan, United States",
+        "head": "A cougar kitten has been photographed in Michigan's Upper Peninsula.",
+        "src": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/a-cougar-kitten-was-recently-spotted-in-michigan-marking-just-the-third-confirmed-cub-in-the-state-in-more-than-100-years-180990049/",
+        "img": "https://images.unsplash.com/photo-1661004527094-07d861089aed?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Small Wonders",
+        "place": "Rome, Italy",
+        "head": "Laser scans have recovered a sentence prised off the Colosseum.",
+        "src": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/for-centuries-a-lost-ghost-inscription-at-the-roman-colosseum-has-puzzled-historians-new-research-is-shedding-light-on-its-lost-message-180990062/",
+        "img": "https://images.unsplash.com/photo-1767371499314-59e5f48b1323?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Quiet Kindness",
+        "place": "Karachi, Pakistan",
+        "head": "A man in Karachi spends his nights ferrying injured animals on a motorbike.",
+        "src": "Mongabay",
+        "url": "https://news.mongabay.com/2026/12/how-a-one-man-motorcycle-ambulance-helps-save-karachi-wildlife-strays-interview-with-syed-faisal/",
+        "img": "https://images.unsplash.com/photo-1707298314242-0230772cbd2d?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Everyday Joy",
+        "place": "London, England",
+        "head": "A hundred and twenty people ran a marathon inside an Ikea.",
+        "src": "UPI",
+        "url": "https://www.upi.com/Odd_News/2026/12/15/ikea-marathon-london/2751797342235/",
+        "img": "https://images.unsplash.com/photo-1770433345456-5490d108247a?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Science & Medicine",
+        "place": "17 countries",
+        "head": "A daily pill cut sickle cell pain crises in a 385-person trial.",
+        "src": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-etavopivat-pain-crises-hemoglobin-people.html",
+        "img": "https://images.unsplash.com/photo-1579154341184-22069e4614d2?w=1600&q=80&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "slug": "2026-12-16",
     "edition": 586,
