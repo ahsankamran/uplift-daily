@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-17",
+    "cat": "Coming Together",
+    "place": "Penmachno, Wales",
+    "head": "More than 490 people bought shares to put Penmachno's only pub into village hands.",
+    "summary": "Cynnal Bro Machno has completed the community purchase of The Eagles, the only pub in the Eryri village of Penmachno, after a share offer raised £145,000 from more than 490 investors in Wales, elsewhere in the UK and overseas. The group, set up by residents last year, topped the share money up with grants from the Welsh Government's Community Facilities Programme, Conwy council's Pride in Place Impact Fund and the Cronfa Cymunedau Eryri fund, and has appointed two villagers, Lindsey Oakes and Mat Vilcans, to run the place. The Eagles keeps trading through the handover, along with its 25-bed bunkhouse, its Welsh classes, its monthly quiz and the Sesiwn Fach open mic night.",
+    "src": "Nation.Cymru",
+    "url": "https://nation.cymru/news/villagers-save-their-pub-after-ps145000-share-appeal",
+    "img": "https://images.unsplash.com/photo-1765652583530-b58fa6966219?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Phil Hearing, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-11",
     "cat": "Coming Together",
     "place": "Porana, Italy",
