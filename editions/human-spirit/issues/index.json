@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-20",
+    "cat": "Human Spirit",
+    "place": "Townsville, Queensland, Australia",
+    "head": "An 89-year-old Townsville man has lost count of the quilts he has sewn for the children's ward.",
+    "summary": "Jim Woods, 89, walked into the children's ward at Townsville Hospital in North Queensland this month carrying bags of bright patchwork quilts he had cut and sewn at home. He contacted Brighter Lives, the hospital's charity partner, to offer them himself, and its chief executive, Stephanie Naunton, said a lot of workmanship goes into each one. Woods learned to knit at four, sitting beside his mother and holding the wool steady so it would not stretch, and as soon as one project is finished he starts the next.",
+    "src": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-20/the-89-year-old-knitter-defying-gender-roles/107496026",
+    "img": "https://images.unsplash.com/photo-1602730273286-22b077c994de?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Jen Couser, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-17",
     "cat": "Human Spirit",
     "place": "Khoksa, Kushtia, Bangladesh",
