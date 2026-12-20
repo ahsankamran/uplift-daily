@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-20",
+    "cat": "Open Hands",
+    "place": "Wester Ross, Scotland, United Kingdom",
+    "head": "The Scottish Wildlife Trust has been handed 15,502 hectares of Wester Ross outright.",
+    "summary": "Three neighbouring estates — Cabuie, Fada and Bruachaig, 15,502 hectares running south of Ullapool from sea level up to the Fannichs — were given to the Scottish Wildlife Trust this week by the owner who bought the ground in 2023 and had already begun restoring it. The land adjoins the 7,618-hectare Inverbroom Estate the charity bought in March 2025, leaving it holding more than 23,000 hectares in one block, with three Munros and the source of the Bruachaig River inside it. Surveys point to about 3,500 hectares of peatland that can be rewetted and at least 1,000 hectares where native woodland could spread back, and the trust says bringing down deer numbers comes first so that young trees survive.",
+    "src": "Ross-shire Journal",
+    "url": "https://www.ross-shirejournal.co.uk/news/billionaire-s-highland-estate-donation-a-gift-of-opportunit-453043/",
+    "img": "https://images.unsplash.com/photo-1570536552376-23d0856e8794?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Gavin Tyte, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-17",
     "cat": "Open Hands",
     "place": "Vashon Island, Washington, USA",
