@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-20",
+    "cat": "Coming Together",
+    "place": "Boise, Idaho, USA",
+    "head": "Boise volunteers built 590 bicycles and handed them to children in a single day.",
+    "summary": "The Boise Bicycle Project gave 590 bikes to children across Idaho's Treasure Valley on December 19, the twentieth year it has run its Holiday Kids Bike Giveaway. Volunteers assembled them over the preceding weeks from donated bikes and parts, letting each child choose the features they wanted, and sewed 121 baskets cut to fit particular bikes. For many of the children it was a first bicycle, and the project treats the day less as a handover than as an introduction to a shop the families can keep using.",
+    "src": "Idaho News 6",
+    "url": "https://www.kivitv.com/downtown-boise/boise-bicycle-project-celebrates-20-years-by-giving-nearly-600-bikes-to-children",
+    "img": "https://images.unsplash.com/photo-1521078803125-7efd09b65b8f?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Christin Hume, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-17",
     "cat": "Coming Together",
     "place": "Penmachno, Wales",
