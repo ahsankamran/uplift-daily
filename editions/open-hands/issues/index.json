@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-22",
+    "cat": "Open Hands",
+    "place": "Dolgellau, Wales, United Kingdom",
+    "head": "A public appeal has raised £13m in a month to buy the Nannau estate near Dolgellau.",
+    "summary": "The Woodland Trust's Welsh arm, Coed Cadw, said on 19 December that donations from members and the public had reached about £13m, roughly a month after it opened the appeal for the 1,531-hectare Nannau estate in Eryri. The estate holds 317 hectares of ancient woodland — fragments of the temperate rainforest that once ran along Wales's western valleys — and the purchase was due to complete before the end of December. Coed Cadw plans to shelter oaks approaching 1,000 years old and plant replacements around them while the estate's farming carries on, and its director, Kylie Jones Mattock, said: \"And now the real hard work starts.\"",
+    "src": "Nation.Cymru",
+    "url": "https://nation.cymru/news/woodland-trust-secures-ps13m-to-buy-historic-welsh-estate-and-restore-ancient-rainforest",
+    "img": "https://images.unsplash.com/photo-1790457739241-4bb94b3ddbf1?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Jonathan Pitches, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-20",
     "cat": "Open Hands",
     "place": "Wester Ross, Scotland, United Kingdom",
