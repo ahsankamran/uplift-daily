@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-22",
+    "slug": "2026-12-22",
+    "edition": 589,
+    "stories": [
+      {
+        "cat": "Small Wonders",
+        "place": "South Island, New Zealand",
+        "head": "Kea laugh about four times as often when the sun is out.",
+        "src": "Phys.org",
+        "url": "https://phys.org/news/2026-12-mountain-parrots-sun.html",
+        "img": "https://images.unsplash.com/photo-1584198775066-05fcc9c4fbbb?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Nature",
+        "place": "Santa Cruz Island, Galápagos, Ecuador",
+        "head": "A small red flycatcher in the Galápagos has had its best breeding season on record.",
+        "src": "Mongabay",
+        "url": "https://news.mongabay.com/2026/12/how-a-galapagos-flycatcher-is-winning-the-battle-against-habitat-loss/",
+        "img": "https://images.unsplash.com/photo-1795469321759-d26cf862b4ac?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Quiet Kindness",
+        "place": "Brunswick, Melbourne, Australia",
+        "head": "A Melbourne apartment block has eaten dinner together every Wednesday for years.",
+        "src": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-12-20/the-neighbourhood-effect/107189778",
+        "img": "https://images.unsplash.com/photo-1670899460364-ebc917bac09a?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Science & Medicine",
+        "place": "Japan",
+        "head": "An older antibiotic has held its own against the drug kept in reserve.",
+        "src": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-alternative-treatment-drug-resistant-coli.html",
+        "img": "https://images.unsplash.com/photo-1516575901726-efcb7a9895a0?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Everyday Joy",
+        "place": "Kimana, Amboseli, Kenya",
+        "head": "Maasai warriors competed at the high jump and the club throw near Kilimanjaro.",
+        "src": "Mongabay",
+        "url": "https://news.mongabay.com/short-article/2026/12/young-maasai-warriors-swap-lion-killing-for-olympic-sports-to-test-prowess/",
+        "img": "https://images.unsplash.com/photo-1533645782036-997947a9d529?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Global Progress",
+        "place": "Guyana",
+        "head": "Guyana has recorded the fewest maternal deaths in its history.",
+        "src": "Caribbean National Weekly",
+        "url": "https://www.caribbeannationalweekly.com/posts/guyana-records-lowest-number-of-maternal-deaths-in-its-history",
+        "img": "https://images.unsplash.com/photo-1766299893214-fec03a6ed973?w=1600&q=80&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "slug": "2026-12-20",
     "edition": 588,
