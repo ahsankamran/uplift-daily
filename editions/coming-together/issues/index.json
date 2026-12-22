@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-22",
+    "cat": "Coming Together",
+    "place": "Guernsey, Channel Islands",
+    "head": "A Guernsey gift appeal delivered 5,400 presents in almost 700 bags.",
+    "summary": "The charity Gifts for the Elderly and Vulnerable packed 5,400 donated presents into almost 700 bags, each holding five to 10 gifts, and took them to the Castel Hospital for islanders cared for by Guernsey's adult community services. When its regular driver became unavailable, chair Donna Patch posted an appeal on Facebook and had offers of help within a few hours, among them Martyn Dorey, Howard Morgan, Josh Gabriel and Louis Mahy, who loaded their cars and drove the bags over. The charity has run the collection for more than a decade, and the bags are now with the island's community health and social care team to hand out over Christmas.",
+    "src": "Guernsey Press",
+    "url": "https://guernseypress.com/news/2026/12/22/volunteers-drive-home-the-message-of-festive-goodwill",
+    "img": "https://images.unsplash.com/photo-1544884576-92fe6c8b154d?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Val Vesa, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-20",
     "cat": "Coming Together",
     "place": "Boise, Idaho, USA",
