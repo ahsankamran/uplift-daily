@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-23",
+    "cat": "Human Spirit",
+    "place": "Shanghai, China",
+    "head": "A Shanghai songwriter has written nearly 100 nursery songs in the city's own dialect.",
+    "summary": "Wang Yuanchao, 48, has written close to 100 nursery songs in Shanghainese since becoming a father in 2010, on subjects as ordinary as sorting rubbish, protecting eyesight and not wasting food. He started with a lullaby for his daughter, began sharing the songs through a public WeChat account in 2014, and for the past two years has taught a weekly music class at Modern Baby Kindergarten in Pudong, where most of last year's preschool arts festival was drawn from his work and the kindergarten arranged for recordings of the whole show to be released publicly. A 2024 paper by the linguist Zhuang Chusheng cited figures showing fewer than one in four Shanghai residents aged 6 to 20 could speak the dialect proficiently; Wang says one class a week cannot turn that around, and intends to keep writing songs and singing them in schools.",
+    "src": "Sixth Tone",
+    "url": "https://www.sixthtone.com/news/1019407",
+    "img": "https://images.unsplash.com/photo-1782567530656-054ce8975ef5?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "jason hu, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-20",
     "cat": "Human Spirit",
     "place": "Townsville, Queensland, Australia",
