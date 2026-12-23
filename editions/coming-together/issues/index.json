@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-23",
+    "cat": "Coming Together",
+    "place": "Fayetteville, Arkansas, USA",
+    "head": "Volunteers have built and placed 126 benches at Northwest Arkansas bus stops this year.",
+    "summary": "Volunteers with Fayetteville Strong and NWA Bench have just delivered 100 more benches to bus stops across Northwest Arkansas, bringing to 126 the number they have built and set down this year at stops served by Ozark Regional Transit and Razorback Transit, at least 45 of them in Fayetteville. The run started with a spring workshop that turned out 26 benches and grew into a bigger autumn build in a facility Ozark Regional Transit lent them, paid for mostly by the volunteers' own donations with help from the group Arkansas Moves. Becky DeClerk, who leads NWA Bench, said each bench \"was built by a neighbor who gave up a weekend to make someone else's wait a little easier\"; the group is now working with the University of Arkansas to put benches at campus stops.",
+    "src": "Fayetteville Flyer",
+    "url": "https://fayettevilleflyer.com/2026/12/23/volunteers-add-at-least-45-benches-to-fayetteville-bus-stops/",
+    "img": "https://images.unsplash.com/photo-1747407823717-558ab02bd44f?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Samuel Cruz, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-22",
     "cat": "Coming Together",
     "place": "Guernsey, Channel Islands",
