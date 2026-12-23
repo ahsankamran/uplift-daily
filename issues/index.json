@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-23",
+    "slug": "2026-12-23",
+    "edition": 590,
+    "stories": [
+      {
+        "cat": "Small Wonders",
+        "place": "Basel, Switzerland",
+        "head": "A pearl sent to a Swiss laboratory turned out to have come from a nautilus.",
+        "src": "Phys.org",
+        "url": "https://phys.org/news/2026-12-centuries-unverified-scientists-nautiluses-pearls.html",
+        "img": "https://images.unsplash.com/photo-1514906438676-20da14bb8dad?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Nature",
+        "place": "Alor, East Nusa Tenggara, Indonesia",
+        "head": "Men who once hunted thresher sharks off Alor now keep watch over them.",
+        "src": "Mongabay",
+        "url": "https://news.mongabay.com/2026/12/former-shark-hunters-turn-frontline-guardians-in-eastern-indonesia-interview-with-rafid-shidqi/",
+        "img": "https://images.unsplash.com/photo-1759373307792-b1425970279e?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Quiet Kindness",
+        "place": "Māngere, Auckland, New Zealand",
+        "head": "A barbecue in the street is how the neighbours in Māngere finally met.",
+        "src": "RNZ",
+        "url": "https://www.rnz.co.nz/news/pacific/3319936/south-auckland-neighbours-come-together-to-prepare-for-emergencies",
+        "img": "https://images.unsplash.com/photo-1498092590708-048e0e2f46d7?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Everyday Joy",
+        "place": "Adelaide, South Australia",
+        "head": "Two Labradors have sniffed their way through 25,000 objects in a museum store.",
+        "src": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/these-two-very-good-dogs-are-sniffing-out-pests-in-museum-collections-they-screened-more-than-25000-items-so-far-180990096/",
+        "img": "https://images.unsplash.com/photo-1772405442022-73adfee1d7d9?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Science & Medicine",
+        "place": "United States",
+        "head": "For children with severe aplastic anaemia, a donor transplant beat the standard drugs.",
+        "src": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-phase-trial-unrelated-donor-transplants.html",
+        "img": "https://images.unsplash.com/photo-1606206591513-adbfbdd7a177?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Global Progress",
+        "place": "36 countries",
+        "head": "A three-year catch-up has given 159 million doses to children who missed them.",
+        "src": "World Health Organization",
+        "url": "https://www.who.int/publications/i/item/9789240127050",
+        "img": "https://images.unsplash.com/photo-1576766125535-b04e15fd0273?w=1600&q=80&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "slug": "2026-12-22",
     "edition": 589,
