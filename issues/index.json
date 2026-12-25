@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-25",
+    "slug": "2026-12-25",
+    "edition": 591,
+    "stories": [
+      {
+        "cat": "Nature",
+        "place": "Lesser Antilles, Caribbean",
+        "head": "Manatees are turning up at islands that had not seen one in a century.",
+        "src": "Mongabay",
+        "url": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
+        "img": "https://images.unsplash.com/photo-1561486462-89834a03cb72?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Quiet Kindness",
+        "place": "Bristol, England",
+        "head": "Four Bristol pubs packed 900 boxes of vegetables and drove them round the city.",
+        "src": "Bristol24/7",
+        "url": "https://www.bristol247.com/news-and-features/news/pubs-bring-community-together-with-christmas-veg-delivery/",
+        "img": "https://images.unsplash.com/photo-1696787739741-6bfc50ed79c7?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Small Wonders",
+        "place": "Kew, England",
+        "head": "The mistletoe over the door carries the largest genome ever assembled.",
+        "src": "Phys.org",
+        "url": "https://phys.org/news/2026-12-festive-mistletoe-largest-genome.html",
+        "img": "https://images.unsplash.com/photo-1772290504994-bc3e49c4ed2f?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Everyday Joy",
+        "place": "Johannesburg, South Africa",
+        "head": "A Johannesburg pupil won a comedy wildlife prize with a sunbird in a petal hat.",
+        "src": "News24",
+        "url": "https://www.news24.com/southafrica/schools-hub/joburg-teen-wins-global-wildlife-photo-award-with-sunbird-playing-dress-up-20261221/",
+        "img": "https://images.unsplash.com/photo-1741338898011-ac930b466c6b?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Science & Medicine",
+        "place": "14 centres in seven countries",
+        "head": "A single gene edit has held sickle cell crises off for years.",
+        "src": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-crispr-gene-years-relief-severe.html",
+        "img": "https://images.unsplash.com/photo-1697192156499-d85cfe1452c0?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Global Progress",
+        "place": "Dubai, United Arab Emirates",
+        "head": "Dubai has met its 2030 clean energy target four years early.",
+        "src": "The National",
+        "url": "https://www.thenationalnews.com/news/uae/2026/12/20/dubai-reaches-2030-clean-energy-target-four-years-early/",
+        "img": "https://images.unsplash.com/photo-1698752822107-69f8973936e4?w=1600&q=80&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "slug": "2026-12-23",
     "edition": 590,
