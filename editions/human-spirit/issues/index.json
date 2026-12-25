@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-25",
+    "cat": "Human Spirit",
+    "place": "Seoul, South Korea",
+    "head": "A Seoul volunteer who has cut older neighbours' hair for 30 years will strike the New Year bell.",
+    "summary": "Seoul has named Park In-soon, a hairdresser who has given free haircuts to older residents for more than three decades, as one of 12 people who will strike the Bosingak bell in Jongno at midnight on December 31. The city put the service record at 12,543 logged hours, and chose the 12 from public nominations with a committee of 10 journalists who cover Seoul City Hall. The bell is sounded 33 times to open the new year, and the rest of the lineup includes an archer, a violinist and a taxi driver who has volunteered between night shifts for 16 years.",
+    "src": "The Korea Times",
+    "url": "https://www.koreatimes.co.kr/southkorea/others/20261224/12-everyday-heroes-to-ring-in-2027-at-seouls-bosingak-bell",
+    "img": "https://images.unsplash.com/photo-1698881064725-a83be53a5d70?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Winged Jedi, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-23",
     "cat": "Human Spirit",
     "place": "Shanghai, China",
