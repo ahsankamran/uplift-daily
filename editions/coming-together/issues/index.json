@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-25",
+    "cat": "Coming Together",
+    "place": "Wellesbourne, England",
+    "head": "A Warwickshire village raised the £15,000 needed to keep its only swimming pool open.",
+    "summary": "Wellesbourne has raised £15,000 to replace the failing lining of the swimming pool at its primary school, the only pool in that part of Warwickshire, and the work was finished last month. The money came from current and former parents, local businesses and the school's Friends association, including a cheque for £4,500 from the organisers of the village beer festival that headteacher Tim Hewitt called \"the last piece in the puzzle\". The pool is back in use by pupils during the day and an evening swim school, and Hewitt says the village intends to keep it running for at least another 25 years.",
+    "src": "Stratford Herald",
+    "url": "https://stratford-herald.com/news/warwickshire-village-goes-to-great-lengths-to-save-swimming-9496371",
+    "img": "https://images.unsplash.com/photo-1651614158095-b98b6c1da74b?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Kevin Paes, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-23",
     "cat": "Coming Together",
     "place": "Fayetteville, Arkansas, USA",
