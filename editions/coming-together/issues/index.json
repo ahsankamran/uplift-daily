@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-26",
+    "cat": "Coming Together",
+    "place": "Norman, Oklahoma, USA",
+    "head": "Hundreds of volunteers served more than 2,000 free Christmas meals in Norman, Oklahoma.",
+    "summary": "The Norman Christmas Day Community Dinner reached its 40th year on Christmas Day, with hundreds of volunteers cooking and serving more than 2,000 free meals and sending another 300 out by car to people who could not leave home. Bob Magarian started the dinner in 1987 with his wife Charmain and their four children and the family has run it every Christmas since, free and open to anyone who walks in, with a toy drive handing out gifts to children alongside the food. Magarian says it grew on its own, \"We just started growing and growing\", and after four decades he still judges the day by the faces in the room.",
+    "src": "KOCO 5",
+    "url": "https://www.koco.com/article/norman-christmas-day-community-dinner-2026/74793980",
+    "img": "https://images.unsplash.com/photo-1774025967891-b4ed833e57ac?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Clint Patterson, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-25",
     "cat": "Coming Together",
     "place": "Wellesbourne, England",
