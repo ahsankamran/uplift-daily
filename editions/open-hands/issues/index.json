@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-26",
+    "cat": "Open Hands",
+    "place": "Outer Banks, North Carolina, USA",
+    "head": "The family that owns 16 marsh islands behind the Outer Banks has signed away the right to build on them.",
+    "summary": "A conservation easement completed on 20 November covers 172 acres of tidal marsh, winding creeks and low wooded ridges across 16 undeveloped islands in Roanoke Sound, behind Bodie Island on North Carolina's Outer Banks. John Wilson IV and Hadley Twiddy, whose family has held the islands for generations, donated the easement to the North Carolina Coastal Land Trust rather than sell the development rights, saying they wanted the protection to hold whoever owns the islands next. Thousands of ducks, geese and swans winter in those marshes, which also shelter young fish, and the ban on building, dredging, docks and marinas now runs with the land permanently.",
+    "src": "WUNC",
+    "url": "https://www.wunc.org/environment/2026-12-21/outer-banks-islands-protected-forever-donation",
+    "img": "https://images.unsplash.com/photo-1701776071616-aa504d9cd928?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Ulrike R. Donohue, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-25",
     "cat": "Open Hands",
     "place": "Hamirpur District, Himachal Pradesh, India",
