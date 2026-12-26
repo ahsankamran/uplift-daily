@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-26",
+    "cat": "Human Spirit",
+    "place": "Sabarimala, Kerala, India",
+    "head": "A daily-wage worker has made Sabarimala's announcements in six languages for 27 years.",
+    "summary": "M M Kumar has worked the pilgrimage season at Kerala's Sabarimala shrine as its announcer for 27 years, 19 of them at Pampa, four at Nilakkal and the past four at Sannidhanam. He announces in Malayalam, Kannada, Tamil, Telugu, Hindi and English, from 3am when the temple opens until 11pm when the sanctum closes, and devotees from other states ask him to find the family members they have been separated from in the crowd. Six announcers were deployed last season; this year Kumar is covering the shrine alone and unpaid, earning his living as a daily-wage worker in Chikkamagaluru and staying away from his wife and two children for months at a time.",
+    "src": "Daijiworld",
+    "url": "https://daijiworld.com/news/newsDisplay?newsID=1338543",
+    "img": "https://images.unsplash.com/photo-1710439672382-87cab6b75e15?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Vishnu Kalanad, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-25",
     "cat": "Human Spirit",
     "place": "Seoul, South Korea",
