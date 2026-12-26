@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-26",
+    "slug": "2026-12-26",
+    "edition": 592,
+    "stories": [
+      {
+        "cat": "Nature",
+        "place": "Taï National Park, Côte d’Ivoire",
+        "head": "Dung beetles are burying the seeds chimpanzees leave behind.",
+        "src": "Mongabay",
+        "url": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/",
+        "img": "https://images.unsplash.com/photo-1686671245298-a22f0a56663e?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Quiet Kindness",
+        "place": "Midway, British Columbia, Canada",
+        "head": "A village in British Columbia has Christmas dinner delivered to every door.",
+        "src": "CBC News",
+        "url": "https://www.cbc.ca/news/canada/british-columbia/kindness-community-british-columbia-village-christmas-holidays-9.7462691",
+        "img": "https://images.unsplash.com/photo-1732576232480-860a36c36d1d?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Small Wonders",
+        "place": "Mekongga Mountains, Sulawesi, Indonesia",
+        "head": "A flying frog new to science wraps its eggs in jelly.",
+        "src": "Mongabay",
+        "url": "https://news.mongabay.com/2026/12/new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-rainforest-mountains/",
+        "img": "https://images.unsplash.com/photo-1545006398-2cf47cd87b90?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Everyday Joy",
+        "place": "Salthill, Galway, Ireland",
+        "head": "Hundreds queued at a Galway diving tower for a Christmas morning dip.",
+        "src": "The Irish Times",
+        "url": "https://www.irishtimes.com/ireland/2026/12/25/it-just-makes-you-feel-alive-hundreds-take-a-christmas-dip-for-galway-charity/",
+        "img": "https://images.unsplash.com/photo-1772541266621-9159ee598c73?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Science & Medicine",
+        "place": "Nanjing, China",
+        "head": "An infusion for Huntington’s disease has cleared its first human test.",
+        "src": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-iv-huntington-therapy-early-benefit.html",
+        "img": "https://images.unsplash.com/photo-1614935151651-0bea6508db6b?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Global Progress",
+        "place": "India",
+        "head": "India has put rooftop solar on 7.5 million homes.",
+        "src": "Mercom India",
+        "url": "https://www.mercomindia.com/pm-surya-ghar-reaches-7-5-million-homes-32507-in-a-single-day",
+        "img": "https://images.unsplash.com/photo-1793028033309-0ffa7478c92f?w=1600&q=80&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "slug": "2026-12-25",
     "edition": 591,
