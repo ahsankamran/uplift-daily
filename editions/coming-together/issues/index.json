@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-27",
+    "cat": "Coming Together",
+    "place": "Orlando, Florida, USA",
+    "head": "Almost 100 shelter animals spent Christmas in foster homes, emptying two Florida shelters.",
+    "summary": "Foster families took almost 100 cats and dogs home from Pet Alliance of Greater Orlando over Christmas, leaving the charity's Sanford shelter completely empty and just four dogs at its Orlando site. The households answered the rescue's annual Home for the Pawlidays drive, which asks local people to keep a shelter animal for a few days and sends each foster off with food, bedding, toys and veterinary care. Pet Alliance posted video of rows of empty kennels on Christmas Eve, and the animals are due back this weekend, leaving the shelters space to take in more and giving anxious dogs a quiet break from kennel life.",
+    "src": "WKMG News 6",
+    "url": "https://www.clickorlando.com/news/local/2026/12/24/pet-alliance-shelters-in-orlando-sanford-almost-empty-as-pets-find-foster-homes-for-christmas/",
+    "img": "https://images.unsplash.com/photo-1760791511030-ddad4c350cbb?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Oscar Aragon, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-26",
     "cat": "Coming Together",
     "place": "Norman, Oklahoma, USA",
