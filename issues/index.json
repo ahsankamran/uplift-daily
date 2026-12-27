@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-27",
+    "slug": "2026-12-27",
+    "edition": 593,
+    "stories": [
+      {
+        "cat": "Everyday Joy",
+        "place": "Mykonos, Greece",
+        "head": "Seventy years on, Mykonos still walks its pelican through the lanes.",
+        "src": "The Associated Press",
+        "url": "https://abcnews.com/Travel/wireStory/mykonos-celebrates-enduring-legacy-petros-pelican-famous-resident-139113312",
+        "img": "https://images.unsplash.com/photo-1658143609438-e5f9921e62b8?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Quiet Kindness",
+        "place": "Bradford, England",
+        "head": "Muslim and Christian women packed Bradford’s Christmas hampers together.",
+        "src": "BBC News",
+        "url": "https://www.bbc.com/news/articles/c94ggrnglrp7o",
+        "img": "https://images.unsplash.com/photo-1608686207856-001b95cf60ca?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Science & Medicine",
+        "place": "Leeds, England",
+        "head": "Hard training does not bring on an irregular heartbeat.",
+        "src": "News Medical",
+        "url": "https://www.news-medical.net/news/20261224/High-intensity-workouts-do-not-raise-atrial-fibrillation-risk-in-men.aspx",
+        "img": "https://images.unsplash.com/photo-1486218119243-13883505764c?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Nature",
+        "place": "Sri Lanka",
+        "head": "Sri Lanka’s rangers knew what the elephants eat; now it is written down.",
+        "src": "Mongabay",
+        "url": "https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka/",
+        "img": "https://images.unsplash.com/photo-1667323170363-e190aa6a2022?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Small Wonders",
+        "place": "Udzungwa Mountains, Tanzania",
+        "head": "A magenta orchid turned up in the spray of Tanzanian waterfalls.",
+        "src": "Mongabay",
+        "url": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
+        "img": "https://images.unsplash.com/photo-1720350180652-6003b80f442a?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Global Progress",
+        "place": "Namibia",
+        "head": "Namibia has cleared trachoma from its last two suspect regions.",
+        "src": "WHO African Region",
+        "url": "https://www.afro.who.int/countries/namibia/news/how-namibias-communities-helped-eliminate-trachoma-public-health-problem",
+        "img": "https://images.unsplash.com/photo-1576210117723-cd06449a467d?w=1600&q=80&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "slug": "2026-12-26",
     "edition": 592,
