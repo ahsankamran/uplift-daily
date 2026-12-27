@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-27",
+    "cat": "Human Spirit",
+    "place": "Tiruppur, Tamil Nadu, India",
+    "head": "A Tiruppur weaver has built a handloom that runs on a single foot pedal.",
+    "summary": "V Karappan, a master weaver near Tiruppur in Tamil Nadu, has built a handloom driven by one foot pedal, which the National Innovation Foundation recorded weaving half a metre an hour and finishing a saree in about 12 hours. He spent several years and his own savings on the design, which uses a pulley-and-gear system and a flywheel to reduce the effort needed and a band brake that stops the loom within seconds; it took a Tamil Nadu state prize at the national grassroots innovation awards in 2023. He built it so that weavers with joint pain or partial paralysis, and people still learning the craft, can work a loom without using their hands.",
+    "src": "The Better India",
+    "url": "https://thebetterindia.com/culture/tiruppur-weaver-karappan-one-leg-handloom-12940046",
+    "img": "https://images.unsplash.com/photo-1788015737547-c54a34cbd562?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Apekshit Srivastava, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-26",
     "cat": "Human Spirit",
     "place": "Sabarimala, Kerala, India",
