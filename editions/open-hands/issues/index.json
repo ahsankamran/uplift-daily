@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-27",
+    "cat": "Open Hands",
+    "place": "Hanover, New Hampshire, USA",
+    "head": "Three high school students have collected about 100 used instruments and given them to school bands in Vermont and New Hampshire.",
+    "summary": "A nonprofit run by three teenagers, Key Change, expects to have handed roughly 100 donated instruments to school music programs across the Upper Valley by the end of December. Hanover High School students Andy Zhang, Jason Wang and Ansh Mishra gather the instruments and pass them on free; seven went to Bradford Elementary School in Vermont, doubling a band that had gone a year without enough to play, and their parents drive the deliveries because the group owns no van. Wang and Mishra graduate in June and Zhang, a junior, will keep the collection going, while the Bradford players rehearse for their first concert.",
+    "src": "WCAX",
+    "url": "https://www.wcax.com/2026/12/25/student-led-nonprofit-gives-instruments-schools-vermont-new-hampshire/",
+    "img": "https://images.unsplash.com/photo-1777730816580-9ac91832b83b?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Laura Rivera, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-26",
     "cat": "Open Hands",
     "place": "Outer Banks, North Carolina, USA",
