@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-28",
+    "cat": "Coming Together",
+    "place": "Salthill, Galway, Ireland",
+    "head": "Hundreds of swimmers took to the Atlantic at Salthill for Galway's 37th Christmas Day charity swim.",
+    "summary": "Hundreds of people climbed down into 10-degree water at the Blackrock diving tower in Salthill on Christmas morning for the 37th Christmas Day Swim in aid of Cope Galway. About 100 volunteers worked the shoreline as lifeguards, Order of Malta first aiders and bucket collectors, and the swim brings in between €40,000 and €50,000 for the charity in a typical year. Cope Galway's head of development, Sharon Fitzpatrick, called it \"such a community event\", and the money goes to the charity's housing and support services in the city through the winter.",
+    "src": "The Irish Times",
+    "url": "https://www.irishtimes.com/ireland/2026/12/25/it-just-makes-you-feel-alive-hundreds-take-a-christmas-dip-for-galway-charity/",
+    "img": "https://images.unsplash.com/photo-1757609206603-16cca0a42114?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Jonathan Borba, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-27",
     "cat": "Coming Together",
     "place": "Orlando, Florida, USA",
