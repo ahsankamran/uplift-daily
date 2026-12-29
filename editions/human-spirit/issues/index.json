@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-29",
+    "cat": "Human Spirit",
+    "place": "Radford, Virginia, USA",
+    "head": "A retired nurse in Virginia has sent out more than 50,000 handmade blankets in 25 years.",
+    "summary": "The New River Valley chapter of Project Linus, run from Radford, Virginia, has given out more than 50,000 handmade blankets in the 25 years since Penny Sweet started it. Sweet set the chapter up as she finished 35 years in nursing, and keeps it going on a network of volunteer sewers and knitters; she tries to put the maker's name on every blanket that leaves her house, and a friend of 100 stitches on the labels. She has already picked Laura Eanes to take the chapter over, though she says she is not ready to step back yet.",
+    "src": "WSLS 10",
+    "url": "https://www.wsls.com/news/local/2026/12/23/blanket-lady-of-radford/",
+    "img": "https://images.unsplash.com/photo-1755138452921-650d508d6b54?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Matt Benson, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-28",
     "cat": "Human Spirit",
     "place": "Suzhou, Jiangsu, China",
