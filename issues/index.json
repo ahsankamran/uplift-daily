@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-29",
+    "slug": "2026-12-29",
+    "edition": 595,
+    "stories": [
+      {
+        "cat": "Nature",
+        "place": "Jilin and Heilongjiang, China",
+        "head": "China’s wild Siberian tigers have gone from 27 to 72 in nine years.",
+        "src": "China Daily",
+        "url": "https://www.chinadaily.com.cn/a/202612/29/WS6b3305a2e4b03ebf851a4e3f.html",
+        "img": "https://images.unsplash.com/photo-1649253842043-527098d522f7?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Quiet Kindness",
+        "place": "Hay, New South Wales, Australia",
+        "head": "A monthly dinner in Hay now sits a hundred people down together.",
+        "src": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-12-22/hay-community-dinners-combat-isolation-loneliness/107500716",
+        "img": "https://images.unsplash.com/photo-1775403834287-f667f0d1677e?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Everyday Joy",
+        "place": "Riverstown, County Sligo, Ireland",
+        "head": "A Sligo village of 400 people has hung a million Christmas bulbs.",
+        "src": "RTÉ",
+        "url": "https://www.rte.ie/news/ireland/2026/1222/1603759-sligo-village-bulbs/",
+        "img": "https://images.unsplash.com/photo-1766671617424-d77a5c24de2d?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Small Wonders",
+        "place": "Santiago, Chile",
+        "head": "Clownfish that can change sex are much harder to wipe out.",
+        "src": "Phys.org",
+        "url": "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html",
+        "img": "https://images.unsplash.com/photo-1544552866-d3ed42536cfd?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Science & Medicine",
+        "place": "Belgium",
+        "head": "Children at greener Belgian schools reported fewer kinds of allergy.",
+        "src": "News Medical",
+        "url": "https://www.news-medical.net/news/20261228/The-bacteria-on-playground-plants-may-hold-clues-to-childhood-allergies.aspx",
+        "img": "https://images.unsplash.com/photo-1778965481042-86f4e60974fc?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Global Progress",
+        "place": "United Kingdom",
+        "head": "Britain fitted more small solar systems this year than in any year before.",
+        "src": "pv magazine",
+        "url": "https://www.pv-magazine.com/2026/12/29/solar-yearbook-2026-uk-solar-breaks-records-as-balcony-pv-opens-new-market/",
+        "img": "https://images.unsplash.com/photo-1655300283247-6b1924b1d152?w=1600&q=80&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "slug": "2026-12-28",
     "edition": 594,
