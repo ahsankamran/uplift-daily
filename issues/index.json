@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-28",
+    "slug": "2026-12-28",
+    "edition": 594,
+    "stories": [
+      {
+        "cat": "Quiet Kindness",
+        "place": "Herbertstown, County Limerick, Ireland",
+        "head": "Two Limerick villages raised the money and bought back their own pubs.",
+        "src": "Irish Examiner",
+        "url": "https://www.irishexaminer.com/business/economy/arid-41954008.html",
+        "img": "https://images.unsplash.com/photo-1636399168376-d05419901e1b?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Small Wonders",
+        "place": "New Zealand",
+        "head": "Kea call out about four times as often when the sun is shining.",
+        "src": "Phys.org",
+        "url": "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html",
+        "img": "https://images.unsplash.com/photo-1584198775066-05fcc9c4fbbb?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Nature",
+        "place": "Uttarakhand, India",
+        "head": "Women in the Uttarakhand hills are farming the Himalaya’s threatened herbs.",
+        "src": "Mongabay",
+        "url": "https://news.mongabay.com/short-article/2026/12/women-farmers-in-india-revive-threatened-himalayan-medicinal-plants/",
+        "img": "https://images.unsplash.com/photo-1775282134622-df39e1c45489?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Everyday Joy",
+        "place": "Tasmania, Australia",
+        "head": "Two photographers have spent years climbing Tasmania’s tallest trees.",
+        "src": "Mongabay",
+        "url": "https://news.mongabay.com/2026/12/getting-up-close-and-personal-with-tasmanias-tallest-trees/",
+        "img": "https://images.unsplash.com/photo-1786326036144-d28397a94a00?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Science & Medicine",
+        "place": "Stockholm, Sweden",
+        "head": "Stockholm’s organised testing more than halved the wait for a prostate scan.",
+        "src": "Karolinska Institutet",
+        "url": "https://news.ki.se/shorter-waiting-times-with-organised-prostate-cancer-testing",
+        "img": "https://images.unsplash.com/photo-1666214282459-c7dff167ecc0?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Global Progress",
+        "place": "Sichuan, China",
+        "head": "Two high-altitude power stations came online in Sichuan on the same day.",
+        "src": "Global Times",
+        "url": "https://www.globaltimes.cn/page/202612/1377017.shtml",
+        "img": "https://images.unsplash.com/photo-1726169118922-920faf36bd1f?w=1600&q=80&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "slug": "2026-12-27",
     "edition": 593,
