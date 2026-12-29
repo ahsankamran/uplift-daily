@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-28",
+    "cat": "Human Spirit",
+    "place": "Suzhou, Jiangsu, China",
+    "head": "A salon owner taught himself trademark law and beat the firm suing small barbershops.",
+    "summary": "The Suzhou Intermediate People's Court in Jiangsu province upheld a ruling reported on Dec. 19 that dismissed every claim against Zhang Meng's shop, Tony's Hair Salon, which a consultancy had sued for 50,000 yuan over its name. Zhang, who had only an elementary school education, began studying trademark law himself after the summons arrived in 2025 and gathered evidence through a WeChat group of fellow defendants, including one owner who had been offered 500 yuan a year to display the trademarked name. The court found the cases had been manufactured and so were not commercial use, reasoning that the roughly 3,800 shops still trading under the same two names can now point to.",
+    "src": "Sixth Tone",
+    "url": "https://www.sixthtone.com/news/1019434",
+    "img": "https://images.unsplash.com/photo-1599719381613-bfa2d02eb305?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "zhang kaiyv, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-27",
     "cat": "Human Spirit",
     "place": "Tiruppur, Tamil Nadu, India",
