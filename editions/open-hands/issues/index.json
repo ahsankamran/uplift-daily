@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-29",
+    "cat": "Open Hands",
+    "place": "Joigny, France",
+    "head": "A resident of Joigny left his whole estate, about 700,000 euros, to the town and its hospital.",
+    "summary": "Patrick Gaudet, born in Joigny in 1952 and dead there in late 2025, left a will giving the commune of Joigny and the town's hospital everything he owned, an estate of roughly 700,000 euros divided equally between them. The bequest is about 400,000 euros in life insurance plus a house in Joigny and a flat in Ris-Orangis that will be sold; mayor Nicolas Soret learned of it only in early 2026, when the notary handling the estate called, and the town has not been able to establish what Gaudet did for a living. Each side expects about 350,000 euros, with the hospital putting its share toward the construction of its replacement and its deficit, and the town putting its half into restoring buildings in the old centre.",
+    "src": "France 3 Bourgogne-Franche-Comté",
+    "url": "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/yonne/700-000-euros-d-heritage-decede-fin-2025-il-legue-toute-sa-fortune-a-la-ville-de-joigny-et-a-son-hopital-3470207.html",
+    "img": "https://images.unsplash.com/photo-1591619781646-746e47498597?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Dag Heinrichowski, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-27",
     "cat": "Open Hands",
     "place": "Hanover, New Hampshire, USA",
