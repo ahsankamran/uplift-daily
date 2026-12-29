@@ -1,7 +1,8 @@
 # Daily Prompt — Coming Together edition
 
-Standalone single-story daily edition. Today's date is whatever
-`date -u +%Y-%m-%d` reports. This is independent of the main 6-category
+Standalone single-story daily edition. Today's date is whatever `echo ${EDITION_DATE:-$(date -u +%Y-%m-%d)}` reports (the workflow pins
+`EDITION_DATE` once at the start of the run — never recompute it from the
+clock, a run can cross UTC midnight). This is independent of the main 6-category
 digest — do not touch `index.html`, `feed.html`, `archive.html`, or the
 root `issues/index.json`. This edition has its own manifest at
 `editions/coming-together/issues/index.json`.

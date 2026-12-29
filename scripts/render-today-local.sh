@@ -104,6 +104,23 @@ if [ "$PULL_OK" -ne 1 ]; then
   fail "git pull failed after 3 attempts — checkout is stale, refusing to render against old state"
 fi
 
+# Catch up first: an edition published after this job's 14:00 run used to never
+# get cards, a PDF or a local archive, because only today's date was considered.
+echo "--- catch-up ---"
+for d in $(node -e '
+  const fs=require("fs");
+  const d=JSON.parse(fs.readFileSync("issues/index.json","utf8"));
+  const since=new Date(Date.now()-14*86400000).toISOString().slice(0,10);
+  for(const e of (Array.isArray(d)?d:d.issues||[]))
+    if(e.date>=since && e.date!==process.argv[1] && !fs.existsSync(`cards/${e.date}/uplift-${e.date}.pdf`)) console.log(e.date);
+' "$DATE"); do
+  echo "catching up $d"
+  node scripts/render-archive-cards.mjs "$d" && node scripts/render-pdf.mjs "$d"
+  mkdir -p "$REPO/../uplift-archive/$d"
+  cp "issues/$d.html" "$REPO/../uplift-archive/$d/" 2>/dev/null
+  [ -d "$REPO/../uplift-archive/$d/cards" ] || cp -R "cards/$d" "$REPO/../uplift-archive/$d/cards" 2>/dev/null
+done
+
 # Idempotent guard: this job runs several times a day because the cloud cron
 # (GitHub Actions) publishes at an unpredictable time. Skip if the edition
 # isn't published yet, or if today's cards are already complete.

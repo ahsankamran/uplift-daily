@@ -1,6 +1,8 @@
 # Daily Prompt — read this every morning
 
-Today's date is whatever `date -u +%Y-%m-%d` reports. The edition number is
+Today's date is whatever `echo ${EDITION_DATE:-$(date -u +%Y-%m-%d)}` reports (the workflow pins
+`EDITION_DATE` once at the start of the run — never recompute it from the
+clock, a run can cross UTC midnight). The edition number is
 the previous issue's number + 1 (look at `issues/index.json`).
 
 ## Step 1 — Find six stories
@@ -110,11 +112,16 @@ different terms — try the specific subject and the specific activity, not
 just the mood. If after real effort nothing genuinely depicts the story,
 **pick a different story**; do not finalize a weak match with a caveat.
 
-An honest generic image is acceptable where the story has no visual
-specifics — fresh vegetables for a dietary-trial story, lab bench work for
-a diagnostics story — *provided it does not imply a place or relationship
-that isn't true*. "Generic but honest" passes. "Evocative but wrong" does
-not.
+Generic, symbolic and stock-prop images fail review: a blood-pressure cuff for
+an insurance story, a handful of pills for an HIV-treatment story, an awareness
+ribbon for a public-health story. Each of those cost a full day's edition.
+
+**So choose the story and its photo together.** Before settling on a story,
+check that a real photo of its subject exists. Prefer subjects stock
+photography genuinely covers: a named species, a craft, a food, a recognisable
+landmark or kind of place. If the story turns on something nobody has uploaded
+(one particular homemade boat, one festival's radish carvings, one station's
+volunteers), pick another story in that category now rather than after review.
 
 Every photo you accept will be independently reviewed twice before the
 edition can publish, and either reviewer rejecting a single card blocks the

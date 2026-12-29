@@ -2,26 +2,72 @@ name: Daily edition
 
 on:
   schedule:
-    # 14:00 UTC = 07:00 PT (PDT). Adjust if you want a different deliver time.
-    - cron: "0 14 * * *"
+    # Three chances a day, not one. The plan job skips any run whose edition
+    # is already published, so the later two cost nothing on a good day and
+    # retry automatically on a bad one. Early and off the hour because GitHub
+    # has been starting these 4 to 14 hours late.
+    - cron: "17 10 * * *"
+    - cron: "17 14 * * *"
+    - cron: "17 18 * * *"
   workflow_dispatch:
     inputs:
       force_publish:
         description: "Publish even if a card fails visual review"
         type: boolean
         default: false
+      edition_date:
+        description: "Edition date YYYY-MM-DD (blank = today, UTC)"
+        type: string
+        default: ""
+
+# Never two at once; a queued run re-checks whether it is still needed.
+concurrency:
+  group: uplift-daily
+  cancel-in-progress: false
 
 permissions:
   contents: write
   id-token: write
 
 jobs:
-  publish:
+  # ============================================================
+  # PLAN — pick the edition date once, and decide whether to run.
+  #
+  # Every step used to recompute `date -u`. Runs that straddled UTC midnight
+  # wrote the edition under one date and looked for it under the next
+  # (2026-11-09, 11-16, 12-28), and runs that STARTED after midnight were
+  # filed under the wrong day. The first cron is 10:17 UTC, so a scheduled
+  # run starting before 10:00 UTC is necessarily yesterday's, late.
+  # ============================================================
+  plan:
     runs-on: ubuntu-latest
+    outputs:
+      date: ${{ steps.plan.outputs.date }}
+      needed: ${{ steps.plan.outputs.needed }}
+    steps:
+      # ref: main, not the triggering commit: a queued run must see what the
+      # run ahead of it just published.
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Pick the date and check whether it is already published
+        id: plan
+        env:
+          EVENT: ${{ github.event_name }}
+          INPUT_DATE: ${{ inputs.edition_date }}
+        run: bash scripts/plan-edition.sh
+
+  publish:
+    needs: plan
+    if: needs.plan.outputs.needed == 'true'
+    runs-on: ubuntu-latest
+    env:
+      EDITION_DATE: ${{ needs.plan.outputs.date }}
     steps:
       - name: Check out repo
         uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 1
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -40,6 +86,8 @@ jobs:
           git config user.name "uplift-bot"
           git config user.email "bot@uplift.daily"
           mkdir -p .qa
+          # Keeps the qa-reports upload from failing on an early exit.
+          echo "$EDITION_DATE" > .qa/edition-date.txt
 
       # ============================================================
       # COMBINED DIGEST — the flagship product. All-or-nothing: if
@@ -51,6 +99,7 @@ jobs:
       - name: Run Claude Code — combined digest
         uses: anthropics/claude-code-action@v1
         with:
+          allowed_bots: "github-actions" # runs relayed by run-now.yml
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           claude_args: "--model claude-opus-5 --allowedTools Bash,Read,Write,Edit,WebSearch,WebFetch"
           # Verbose on purpose: a run on 2026-10-01..03 reported clean success
@@ -59,6 +108,9 @@ jobs:
           # undiagnosable after the fact.
           show_full_output: true
           prompt: |
+            Today's edition date is ${{ env.EDITION_DATE }} (pinned by the
+            workflow; use it, not the clock, everywhere a date is needed).
+
             You are the editor for the day. Read CLAUDE.md and DAILY.md
             in this repo, then produce today's edition following the
             instructions in DAILY.md. When done, commit (do NOT push —
@@ -74,7 +126,7 @@ jobs:
       # downstream would have caught it on its own.
       - name: Verify today's combined digest was actually written
         run: |
-          TODAY="$(date -u +%Y-%m-%d)"
+          TODAY="$EDITION_DATE"
           NEWEST=$(node -e '
             const fs = require("fs");
             const d = JSON.parse(fs.readFileSync("issues/index.json", "utf8"));
@@ -99,10 +151,24 @@ jobs:
         run: |
           node scripts/inject-section-nav.mjs || echo "::warning::section-bar injection failed; publishing without refreshing it"
           git add index.html archive.html 2>/dev/null || true
-          git commit -m "Section bar — $(date -u +%Y-%m-%d)" || true
+          git commit -m "Section bar — $EDITION_DATE" || true
 
+      # Records the result instead of exiting: a dead link goes to the repair
+      # rounds below like a bad photo does. The evaluate step still refuses to
+      # publish unless this ends up passing.
       - name: Tier 1 QA — combined digest
-        run: node scripts/qa-edition.mjs "$(date -u +%Y-%m-%d)"
+        id: tier1
+        shell: bash
+        run: |
+          set -o pipefail
+          if node scripts/qa-edition.mjs "$EDITION_DATE" | tee .qa/tier1-combined.txt; then
+            S=pass
+          else
+            S=fail
+            echo "::warning::combined digest failed Tier 1 — sending it to repair"
+          fi
+          echo "$S" > .qa/tier1-combined.status
+          echo "status=$S" >> "$GITHUB_OUTPUT"
 
       # render-archive-cards.mjs, not render-cards.mjs: Tier 2 reviews
       # cards/<date>/feed/*.png and only this script produces that layout
@@ -110,7 +176,7 @@ jobs:
       # reviewers had been globbing whatever they could find. This is also
       # the photo-led output the PDF and the WhatsApp sender expect.
       - name: Render combined digest's IG cards
-        run: node scripts/render-archive-cards.mjs "$(date -u +%Y-%m-%d)"
+        run: node scripts/render-archive-cards.mjs "$EDITION_DATE"
 
       # ============================================================
       # THREE NEW CATEGORIES — independent of the combined digest and
@@ -122,10 +188,14 @@ jobs:
       - name: Run Claude Code — Coming Together
         uses: anthropics/claude-code-action@v1
         with:
+          allowed_bots: "github-actions" # runs relayed by run-now.yml
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           claude_args: "--model claude-opus-5 --allowedTools Bash,Read,Write,Edit,WebSearch,WebFetch"
           show_full_output: true
           prompt: |
+            Today's edition date is ${{ env.EDITION_DATE }} (pinned by the
+            workflow; use it, not the clock, everywhere a date is needed).
+
             Read editions/coming-together/DAILY.md and CLAUDE.md in this
             repo, then produce today's Coming Together edition following
             those instructions exactly, including the photo-matching
@@ -135,10 +205,14 @@ jobs:
       - name: Run Claude Code — Open Hands
         uses: anthropics/claude-code-action@v1
         with:
+          allowed_bots: "github-actions" # runs relayed by run-now.yml
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           claude_args: "--model claude-opus-5 --allowedTools Bash,Read,Write,Edit,WebSearch,WebFetch"
           show_full_output: true
           prompt: |
+            Today's edition date is ${{ env.EDITION_DATE }} (pinned by the
+            workflow; use it, not the clock, everywhere a date is needed).
+
             Read editions/open-hands/DAILY.md and CLAUDE.md in this repo,
             then produce today's Open Hands edition following those
             instructions exactly, including the photo-matching standard
@@ -148,10 +222,14 @@ jobs:
       - name: Run Claude Code — Human Spirit
         uses: anthropics/claude-code-action@v1
         with:
+          allowed_bots: "github-actions" # runs relayed by run-now.yml
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           claude_args: "--model claude-opus-5 --allowedTools Bash,Read,Write,Edit,WebSearch,WebFetch"
           show_full_output: true
           prompt: |
+            Today's edition date is ${{ env.EDITION_DATE }} (pinned by the
+            workflow; use it, not the clock, everywhere a date is needed).
+
             Read editions/human-spirit/DAILY.md and CLAUDE.md in this
             repo, then produce today's Human Spirit edition following
             those instructions exactly, including the suffering-as-setup
@@ -161,7 +239,7 @@ jobs:
 
       - name: Tier 1 QA — the three new categories
         run: |
-          TODAY="$(date -u +%Y-%m-%d)"
+          TODAY="$EDITION_DATE"
           for slug in coming-together open-hands human-spirit; do
             if node scripts/qa-edition.mjs "$TODAY" "$slug"; then
               echo pass > ".qa/tier1-$slug.status"
@@ -173,7 +251,7 @@ jobs:
 
       - name: Render sample cards for new categories that passed Tier 1
         run: |
-          TODAY="$(date -u +%Y-%m-%d)"
+          TODAY="$EDITION_DATE"
           for slug in coming-together open-hands human-spirit; do
             if [ "$(cat ".qa/tier1-$slug.status" 2>/dev/null)" != "pass" ]; then
               echo "skip $slug — did not pass Tier 1"
@@ -213,13 +291,17 @@ jobs:
       - name: Tier 2 QA — visual review (pass 1)
         uses: anthropics/claude-code-action@v1
         with:
+          allowed_bots: "github-actions" # runs relayed by run-now.yml
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           claude_args: "--model claude-opus-5 --allowedTools Read,Bash"
           prompt: |
+            Today's edition date is ${{ env.EDITION_DATE }} (pinned by the
+            workflow; use it, not the clock, everywhere a date is needed).
+
             Read scripts/qa-visual-review.md and follow its procedure and
-            "Automated contract" section exactly. Run `date -u +%Y-%m-%d`
-            yourself via Bash to get today's date — use that for every
-            path below.
+            "Automated contract" section exactly. Get today's edition date by
+            running `echo $EDITION_DATE` via Bash (the workflow pinned it;
+            do not use `date`) — use that for every path below.
 
             Review today's combined digest: the 6 feed cards at
             cards/<today>/feed/*.png, matched against issues/index.json's
@@ -242,13 +324,17 @@ jobs:
       - name: Tier 2 QA — visual review (pass 2)
         uses: anthropics/claude-code-action@v1
         with:
+          allowed_bots: "github-actions" # runs relayed by run-now.yml
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           claude_args: "--model claude-opus-5 --allowedTools Read,Bash"
           prompt: |
+            Today's edition date is ${{ env.EDITION_DATE }} (pinned by the
+            workflow; use it, not the clock, everywhere a date is needed).
+
             Read scripts/qa-visual-review.md and follow its procedure and
-            "Automated contract" section exactly. Run `date -u +%Y-%m-%d`
-            yourself via Bash to get today's date — use that for every
-            path below.
+            "Automated contract" section exactly. Get today's edition date by
+            running `echo $EDITION_DATE` via Bash (the workflow pinned it;
+            do not use `date`) — use that for every path below.
 
             Review today's combined digest: the 6 feed cards at
             cards/<today>/feed/*.png, matched against issues/index.json's
@@ -277,122 +363,35 @@ jobs:
         id: merge1
         run: node scripts/merge-tier2.mjs 6
 
-      # Without this, a reviewer malfunction is invisible: the reports live
-      # only on the runner, the job dies, and there is nothing to inspect.
-      # That is how a one-line shape mismatch discarded every edition from
-      # 2026-10-05 to 10-31 while every step before it reported success.
       # ============================================================
-      # REPAIR ROUND — one bounded second chance.
-      #
-      # Blocking without repairing is what turned ordinary photo misses
-      # into 27 consecutive days of nothing published (2026-10-05..10-31):
-      # the reviewers correctly rejected mood-matched photos every single
-      # day, and nothing ever went back and fixed them. A gate that can
-      # only say no is a gate that eventually says no forever.
-      #
-      # Runs only when something was actually blocked, fixes only the
-      # cards the reviewers named, then re-renders and re-reviews. Exactly
-      # one round, so a pathological day costs one extra cycle, not an
-      # unbounded loop.
+      # REPAIR — up to three bounded rounds, each only if still needed.
+      # Round 1 looks for a better photo; rounds 2 and 3 replace the story.
+      # Nothing the reviewers reject is ever published. See
+      # .github/actions/repair-round/action.yml.
       # ============================================================
-
-      - name: Repair the photos the reviewers rejected
-        if: steps.merge1.outputs.blocked != '0' && steps.merge1.outputs.blocked != ''
-        uses: anthropics/claude-code-action@v1
+      - name: Repair round 1
+        id: repair1
+        if: steps.tier1.outputs.status != 'pass' || steps.merge1.outputs.blocked != '0'
+        uses: ./.github/actions/repair-round
         with:
+          round: "1"
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          claude_args: "--model claude-opus-5 --allowedTools Bash,Read,Write,Edit,WebSearch,WebFetch"
-          show_full_output: true
-          prompt: |
-            Today's edition was blocked by visual review. Your job is to
-            fix the rejected photos — nothing else. Do not change any
-            headline, summary, source, URL, or story.
 
-            Read .qa/tier2-report.json. Every entry under
-            editions.combined with "pass": false has a "reason" naming
-            exactly what is wrong with that card's photo. Card number N
-            corresponds to the Nth story in today's entry in
-            issues/index.json.
-
-            For each failed card, read DAILY.md Step 3 and follow it
-            properly — in particular, you MUST download each candidate
-            photo (curl -sL "<url>" -o /tmp/c.jpg) and LOOK at it with
-            the Read tool before accepting it. The previous attempt
-            failed precisely because photos were chosen from search
-            results and metadata without being viewed. Unsplash titles
-            are frequently wrong.
-
-            Judge each replacement on subject, place and relationship,
-            against the specific reason the reviewer gave. Search on the
-            story's actual subject and activity, not its mood. If you
-            genuinely cannot find an honest photo for a story, it is
-            better to pick a generic-but-truthful image that implies no
-            false place or relationship than to repeat a wrong one.
-
-            Update the img URL, the photographer credit, AND the alt text
-            in every place that story appears: issues/index.json,
-            index.html, issues/<today>.html and feed.html. Stale alt text
-            describing the old photo is itself a defect — it misdescribes
-            the image to screen-reader users.
-
-            Do NOT run git add, git commit or git push. The three
-            category editions are deliberately left uncommitted at this
-            point so a QA-rejected one can be discarded later; a commit
-            here sweeps them in and makes rejected work un-discardable.
-            On 2026-11-01 exactly that happened and an edition both
-            reviewers had rejected was published. Write the files and
-            stop — the workflow commits what passed.
-
-      # Scoped deliberately: only the combined digest's own files. The
-      # three category editions must stay uncommitted so the evaluate step
-      # can still discard a rejected one.
-      - name: Commit the combined digest's repairs
-        if: steps.merge1.outputs.blocked != '0' && steps.merge1.outputs.blocked != ''
-        run: |
-          TODAY="$(date -u +%Y-%m-%d)"
-          git add index.html feed.html archive.html issues/index.json "issues/$TODAY.html" 2>/dev/null || true
-          git commit -m "Photo repairs — $TODAY" || true
-
-      - name: Re-render cards after repair
-        if: steps.merge1.outputs.blocked != '0' && steps.merge1.outputs.blocked != ''
-        run: |
-          rm -rf "cards/$(date -u +%Y-%m-%d)"
-          node scripts/render-archive-cards.mjs "$(date -u +%Y-%m-%d)"
-
-      - name: Tier 2 re-review after repair
-        if: steps.merge1.outputs.blocked != '0' && steps.merge1.outputs.blocked != ''
-        uses: anthropics/claude-code-action@v1
+      - name: Repair round 2
+        id: repair2
+        if: steps.repair1.outputs.ok == 'false'
+        uses: ./.github/actions/repair-round
         with:
+          round: "2"
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          claude_args: "--model claude-opus-5 --allowedTools Read,Bash"
-          prompt: |
-            Read scripts/qa-visual-review.md and follow its procedure and
-            "Automated contract" section exactly. Run `date -u +%Y-%m-%d`
-            via Bash for today's date.
 
-            These cards have just had their photos repaired after an
-            earlier review rejected them. Review ALL six feed cards at
-            cards/<today>/feed/*.png afresh against issues/index.json's
-            entry for today — not only the ones that failed before, since
-            a repair can introduce a new problem.
-
-            Judge the images yourself. Do not read any existing verdict
-            file; form your own view.
-
-            Write your verdict to .qa/tier2-report-1.json in exactly the
-            JSON shape the contract specifies, overwriting it. Do not
-            write .qa/tier2-report-2.json — a single honest opinion is
-            better than one opinion copied twice to look like two, and
-            the merge step reports the reduced coverage openly.
-
-      - name: Re-merge after repair
-        if: steps.merge1.outputs.blocked != '0' && steps.merge1.outputs.blocked != ''
-        run: |
-          # The first round's pass-2 report describes the OLD photos; if
-          # left in place the merge would blend pre- and post-repair
-          # verdicts and could re-block a card that was just fixed.
-          rm -f .qa/tier2-report-2.json
-          node scripts/merge-tier2.mjs 6
+      - name: Repair round 3
+        id: repair3
+        if: steps.repair2.outputs.ok == 'false'
+        uses: ./.github/actions/repair-round
+        with:
+          round: "3"
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
 
       # Twenty-seven editions were researched, written, committed on the
       # runner — and destroyed, because the push failed and GitHub throws
@@ -431,7 +430,11 @@ jobs:
         env:
           FORCE_PUBLISH: ${{ inputs.force_publish && '1' || '0' }}
         run: |
-          TODAY="$(date -u +%Y-%m-%d)"
+          TODAY="$EDITION_DATE"
+          if [ "$(cat .qa/tier1-combined.status)" != pass ]; then
+            echo "::error::Not publishing: a link or image is still broken after repair. See .qa/tier1-combined.txt in the qa-reports artifact."
+            exit 1
+          fi
           node scripts/evaluate-qa.mjs
 
           # The combined digest was already committed by its own step; if
@@ -463,13 +466,13 @@ jobs:
       # at any time; the digest is not.
       - name: Derive the 6 category editions
         run: |
-          if node scripts/build-category-editions.mjs "$(date -u +%Y-%m-%d)"; then
+          if node scripts/build-category-editions.mjs "$EDITION_DATE"; then
             echo "all category editions derived"
           else
             echo "::warning::Some category editions failed to derive. The combined digest still publishes; re-run scripts/build-category-editions.mjs for that date to backfill them."
           fi
           git add editions/quiet-kindness/ editions/small-wonders/ editions/everyday-joy/ editions/nature/ editions/science-medicine/ editions/global-progress/ 2>/dev/null || true
-          git commit -m "Derived category editions — $(date -u +%Y-%m-%d)" || true
+          git commit -m "Derived category editions — $EDITION_DATE" || true
 
       # cards/ is gitignored repo-wide, so there is deliberately nothing to
       # commit here — the rendered cards are build output, reachable via
@@ -514,11 +517,11 @@ jobs:
         if: failure()
         run: |
           {
-            echo "## Uplift daily FAILED — $(date -u +%Y-%m-%d)"
+            echo "## Uplift daily FAILED — $EDITION_DATE"
             echo
             echo "No edition was published. Download the **qa-reports** artifact on this run for the Tier 2 verdicts."
             echo
-            echo "If a card genuinely failed visual review, fix the photo and re-run."
+            echo "The next scheduled run retries this automatically until 10:00 UTC. After that, re-run by hand with **edition_date** set."
             echo "If the reviewers malfunctioned, re-run with **force_publish** checked."
           } >> "$GITHUB_STEP_SUMMARY"
 

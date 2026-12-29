@@ -1,0 +1,26 @@
+name: Run an edition now
+
+# Pushing a date in .github/run-now starts daily.yml for that date, from a
+# machine that has git access but no GitHub token. It relays instead of
+# running the job itself because claude-code-action rejects `push` events.
+on:
+  push:
+    branches: [main]
+    paths: [".github/run-now"]
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  relay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dispatch the daily workflow
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          D="$(tr -d '[:space:]' < .github/run-now)"
+          echo "$D" | grep -Eq '^[0-9]{4}-[0-9]{2}-[0-9]{2}$' || { echo "::error::bad date '$D'"; exit 1; }
+          gh workflow run daily.yml --ref main -f edition_date="$D"

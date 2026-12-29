@@ -1,0 +1,150 @@
+name: Repair round
+description: >
+  One bounded attempt to fix cards that failed QA: repair, commit, re-check
+  links, re-render, re-review. daily.yml calls this up to three times. Until
+  2026-12-28 there was a single photo-only round, and 11 of the 15 failed days
+  examined from Nov 6 on were whole editions discarded because one or two cards
+  still missed after it.
+
+inputs:
+  round:
+    description: "1 = try a better photo first; 2+ = replace the story"
+    required: true
+  claude_code_oauth_token:
+    description: Claude Code token
+    required: true
+
+outputs:
+  ok:
+    description: "'true' when every link and every card passed"
+    value: ${{ steps.result.outputs.ok }}
+
+runs:
+  using: composite
+  steps:
+    - name: Repair what QA rejected
+      uses: anthropics/claude-code-action@v1
+      with:
+        allowed_bots: "github-actions" # runs relayed by run-now.yml
+        claude_code_oauth_token: ${{ inputs.claude_code_oauth_token }}
+        claude_args: "--model claude-opus-5 --allowedTools Bash,Read,Write,Edit,WebSearch,WebFetch"
+        show_full_output: true
+        prompt: |
+          Today's edition date is ${{ env.EDITION_DATE }} (pinned by the
+          workflow; use it, not the clock, everywhere a date is needed).
+
+          Today's edition was blocked by QA. This is repair round
+          ${{ inputs.round }} of 3. Fix the rejected cards and leave every
+          other card exactly as it is.
+
+          What failed:
+          - .qa/tier1-combined.txt: every "BLOCK:" line is a dead link or
+            broken image. "#N" is the Nth story.
+          - .qa/tier2-report.json (may be absent): every entry under
+            editions.combined with "pass": false has a "reason" naming what
+            is wrong with that card's photo. "n" is the Nth story.
+          Story N is the Nth entry of today's "stories" in issues/index.json.
+
+          How to fix each failed card:
+          - Dead article link: find the correct URL of that same article. If
+            there is none, replace the story.
+          - Rejected photo, round 1: search for a photo of the story's actual
+            subject, using the reviewer's reason. If no genuine match turns
+            up after a real effort, replace the story.
+          - Rejected photo, round 2 or 3: replace the story. A photo search
+            has already failed for it, so do not keep hunting.
+
+          Never settle for a generic, symbolic or mood-matched photo. The
+          reviewers reject those, and rightly so.
+
+          Replacing a story: keep the same category and the same position N.
+          Read DAILY.md Steps 1 to 3 and meet every rule there: published in
+          the last 7 days, verified by web search, exact article URL, at most
+          one US story in the edition, not already used in recent entries of
+          issues/index.json. Choose the story and its photo TOGETHER: pick a
+          subject that stock photography really covers (a named animal,
+          plant, craft, food, well-known landmark or kind of place) and
+          confirm the photo before committing to the story.
+
+          For every photo, download it (curl -sL "<url>" -o /tmp/c.jpg) and
+          LOOK at it with the Read tool before accepting it. Judge subject,
+          place and relationship. Unsplash titles are frequently wrong.
+
+          Update everything about the card everywhere it appears: today's
+          entry in issues/index.json, plus index.html,
+          issues/${{ env.EDITION_DATE }}.html, feed.html and archive.html.
+          That means category, place, headline, summary, source, URL, image,
+          photographer credit and alt text. Nothing from the old photo or
+          story may remain.
+
+          Do NOT run git add, git commit or git push. The category editions
+          are deliberately uncommitted at this point so a rejected one can be
+          discarded later. Write the files and stop.
+
+    # Scoped to the combined digest's own files; the category editions must
+    # stay uncommitted so the evaluate step can still discard them.
+    - name: Commit the repairs
+      shell: bash
+      run: |
+        git add index.html feed.html archive.html issues/index.json "issues/$EDITION_DATE.html"
+        git commit -m "Repairs (round ${{ inputs.round }}) — $EDITION_DATE" || echo "nothing changed"
+
+    - name: Re-check links and images
+      id: tier1
+      shell: bash
+      run: |
+        set -o pipefail
+        if node scripts/qa-edition.mjs "$EDITION_DATE" | tee .qa/tier1-combined.txt; then
+          echo pass > .qa/tier1-combined.status
+        else
+          echo fail > .qa/tier1-combined.status
+        fi
+
+    # Old verdicts describe the OLD cards. Remove them all, so that a
+    # reviewer that writes nothing fails loudly instead of leaving a stale
+    # verdict to be read as a fresh one.
+    - name: Re-render the cards
+      shell: bash
+      run: |
+        rm -rf "cards/$EDITION_DATE"
+        rm -f .qa/tier2-report.json .qa/tier2-report-1.json .qa/tier2-report-2.json
+        node scripts/render-archive-cards.mjs "$EDITION_DATE"
+
+    - name: Re-review all six cards
+      uses: anthropics/claude-code-action@v1
+      with:
+        allowed_bots: "github-actions" # runs relayed by run-now.yml
+        claude_code_oauth_token: ${{ inputs.claude_code_oauth_token }}
+        claude_args: "--model claude-opus-5 --allowedTools Read,Bash"
+        prompt: |
+          Today's edition date is ${{ env.EDITION_DATE }} (pinned by the
+          workflow; use it, not the clock, everywhere a date is needed).
+
+          Read scripts/qa-visual-review.md and follow its procedure and
+          "Automated contract" section exactly.
+
+          Some of these cards were just repaired after an earlier review
+          rejected them. Review ALL six feed cards at
+          cards/${{ env.EDITION_DATE }}/feed/*.png afresh against today's
+          entry in issues/index.json, since a repair can introduce a new
+          problem. Report all six.
+
+          Judge the images yourself and form your own view.
+
+          Write your verdict to .qa/tier2-report-1.json in exactly the JSON
+          shape the contract specifies. Do not write .qa/tier2-report-2.json;
+          the merge step reports the single-reviewer coverage openly.
+
+    - name: Merge
+      id: merge
+      shell: bash
+      run: node scripts/merge-tier2.mjs 6
+
+    - name: Result
+      id: result
+      shell: bash
+      run: |
+        ok=false
+        if [ "$(cat .qa/tier1-combined.status)" = pass ] && [ "${{ steps.merge.outputs.blocked }}" = 0 ]; then ok=true; fi
+        echo "ok=$ok" >> "$GITHUB_OUTPUT"
+        echo "repair round ${{ inputs.round }}: ok=$ok"

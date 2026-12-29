@@ -13,7 +13,8 @@ it to produce the next edition. You (Claude Code) are the editor.
 2. Find six stories using web search (criteria in DAILY.md) — one from each
    of the six categories.
 3. Snapshot the current homepage into the archive:
-   `cp index.html issues/$(date -u +%Y-%m-%d).html` (use UTC).
+   `cp index.html issues/${EDITION_DATE:-$(date -u +%Y-%m-%d)}.html` (use UTC;
+   `EDITION_DATE` is pinned by the workflow — prefer it over the clock).
 4. Update `index.html` with today's edition:
    - new dateline (today's date, issue no = previous + 1)
    - new lead story (one big, photo-led)
@@ -77,6 +78,17 @@ cards/              # generated cards + PDFs, one folder per date — GITIGNORED
 .github/workflows/daily.yml   # the cloud cron that runs you
 ```
 
+## How the cloud job stays reliable
+
+- Three crons a day; `scripts/plan-edition.sh` pins the edition date and skips
+  the run if that edition is already published. A failed run is retried by the
+  next one.
+- Cards that fail QA get up to three repair rounds
+  (`.github/actions/repair-round`): a better photo first, then a different
+  story. Nothing the reviewers reject is published.
+- To run on demand with only git access: write a date into `.github/run-now`,
+  commit and push (`run-now.yml` relays it). An edition older than the newest published one is refused.
+
 ## Local automation (runs on the mac mini — NOT part of the cloud cron)
 
 A launchd agent (`com.uplift.cards`, 2 PM PT) runs `scripts/render-today-local.sh`,
@@ -136,9 +148,9 @@ send remains 2026-06-27.
 
 Treat this channel as unreliable by design: it is unofficial automation
 against WhatsApp's ToS (as noted in `send-whatsapp.mjs`), so enforcement
-is a feature of the platform, not a bug in this repo. Email (Phase 5,
-`scripts/send-email.mjs` + Resend, running in the cloud job) is the
-channel to depend on; WhatsApp is best-effort.
+is a feature of the platform, not a bug in this repo. WhatsApp is
+best-effort. `scripts/send-email.mjs` (Resend) exists but is NOT wired into
+the cloud job: it needs a `RESEND_API_KEY` that has not been set up.
 
 Two launchd agents now: `com.uplift.cards` (2 PM daily — publish, render, send,
 and a link health check that runs *first*, so session health no longer depends
