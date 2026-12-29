@@ -12,7 +12,9 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "relink": "node scripts/relink-whatsapp.mjs",
     "health": "node scripts/whatsapp-health.mjs",
-    "daily": "bash scripts/render-today-local.sh"
+    "daily": "bash scripts/render-today-local.sh",
+    "instagram": "node scripts/post-instagram.mjs",
+    "instagram-setup": "node scripts/setup-instagram.mjs"
   },
   "keywords": [],
   "author": "",

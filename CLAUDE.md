@@ -152,7 +152,7 @@ is a feature of the platform, not a bug in this repo. WhatsApp is
 best-effort. `scripts/send-email.mjs` (Resend) exists but is NOT wired into
 the cloud job: it needs a `RESEND_API_KEY` that has not been set up.
 
-Two launchd agents now: `com.uplift.cards` (2 PM daily — publish, render, send,
+Two launchd agents for WhatsApp: `com.uplift.cards` (2 PM daily — publish, render, send,
 and a link health check that runs *first*, so session health no longer depends
 on an edition existing) and `com.uplift.health` (Fridays 9 AM — an independent
 audit that survives the daily job breaking, and also alerts when the link is
@@ -164,6 +164,18 @@ healthy but nothing has been delivered in days). Both escalate via `alert.sh`.
 writing a marker makes delivered editions look undelivered forever — that is
 exactly how a 2026-06-12 backfill of 32 editions nearly got re-sent as
 duplicates on 2026-08-29.
+
+### Instagram
+
+`com.uplift.instagram` (hourly, installed by `npm run instagram-setup`) runs
+`scripts/post-instagram-local.sh` → `scripts/post-instagram.mjs`: one carousel
+with caption and alt text, plus one Story per card, for the newest edition.
+- Token: `~/.config/uplift/instagram.json`, outside this public repo. Renewed
+  weekly; it dies after 60 days without a renewal, then re-run the setup.
+- Images are served from the one-commit `ig-cards` branch, force-replaced daily.
+- `cards/<date>/.instagram.json` records what was posted. Deleting it causes
+  duplicate posts.
+- Preview without posting: `npm run instagram -- --dry-run`
 
 The cloud editor (you, in CI) does **not** need to run any of these.
 
