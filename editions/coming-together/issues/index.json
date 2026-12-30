@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-30",
+    "cat": "Coming Together",
+    "place": "Moulvibazar, Bangladesh",
+    "head": "Villagers in Moulvibazar built a 300-foot bamboo bridge over the Burijuri with money they raised themselves.",
+    "summary": "About 15 young men from Suprakandi and the villages around it spent close to a month lashing a 300-foot bamboo walkway, four feet wide, across the Burijuri River in Rajnagar, Moulvibazar. The roughly one lakh taka it cost came from households giving 500 or 1,000 taka each and from people from the area working abroad, and anyone with no money to spare carried bamboo instead. At least 10 villages now cross on foot where they used to wait for a boat, and the builders have asked the local administration for a permanent span.",
+    "src": "The New Nation",
+    "url": "https://dailynewnation.com/news/881517",
+    "img": "https://images.unsplash.com/photo-1778142867112-ac896c976245?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Imdad Jayd, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-28",
     "cat": "Coming Together",
     "place": "Salthill, Galway, Ireland",
