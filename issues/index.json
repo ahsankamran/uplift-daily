@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-30",
+    "slug": "2026-12-30",
+    "edition": 596,
+    "stories": [
+      {
+        "cat": "Nature",
+        "place": "Koh Libong, Trang, Thailand",
+        "head": "The dugongs off Koh Libong have gone from ten to thirty-three.",
+        "src": "Mongabay",
+        "url": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/",
+        "img": "https://images.unsplash.com/photo-1514854560434-dac06a4c6701?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Everyday Joy",
+        "place": "Rome, Italy",
+        "head": "Rome has opened the tunnels under the Capitoline Hill to visitors.",
+        "src": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/for-the-first-time-visitors-can-explore-the-centuries-old-underground-tunnels-beneath-romes-capitoline-hill-revealing-ancient-temple-foundations-and-a-demolished-neighborhood-180990121/",
+        "img": "https://images.unsplash.com/photo-1798273871486-b86e7248d0eb?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Quiet Kindness",
+        "place": "Netherlands",
+        "head": "Twenty thousand Dutch people have signed up to spend an hour a week with a newcomer.",
+        "src": "NL Times",
+        "url": "https://nltimes.nl/2026/12/27/dutch-residents-volunteer-help-refugees-integrate-friendship",
+        "img": "https://images.unsplash.com/photo-1790749871231-d0c901d65c0e?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Small Wonders",
+        "place": "Aberdare Mountains, Kenya",
+        "head": "Kenya’s legendary spotted lion turns out to have been a lion.",
+        "src": "Phys.org",
+        "url": "https://phys.org/news/2026-12-century-museum-skin-kenya-legendary.html",
+        "img": "https://images.unsplash.com/photo-1724581777107-c132d05753a4?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Science & Medicine",
+        "place": "Osaka, Japan",
+        "head": "Strawberry leaves, the part growers throw away, protected nerve cells in mice.",
+        "src": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+        "img": "https://images.unsplash.com/photo-1775407786878-36dc07a87bb2?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Global Progress",
+        "place": "Romania",
+        "head": "Romania has reached its 2030 solar target four years early.",
+        "src": "Balkan Green Energy News",
+        "url": "https://balkangreenenergynews.com/romania-posts-yet-another-solar-growth-record-approaches-2030-target",
+        "img": "https://images.unsplash.com/photo-1780922576207-7eb4b93a4b9e?w=1600&q=80&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "slug": "2026-12-29",
     "edition": 595,
