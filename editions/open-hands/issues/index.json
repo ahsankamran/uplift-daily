@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-31",
+    "cat": "Open Hands",
+    "place": "Western Cape, South Africa",
+    "head": "Five Western Cape landowners have put 9,085 hectares of their own land into permanent nature reserves.",
+    "summary": "Five privately owned properties in South Africa's Western Cape were declared nature reserves between April and December, placing 9,085 hectares of the Cape's fynbos, renosterveld and Karoo veld under permanent legal protection. The owners keep their title deeds but commit the land to long-term conservation under the national protected areas act, a route CapeNature's stewardship team negotiates property by property; the largest, the 4,241-hectare Driekuil on the northern West Coast, extends an existing reserve, and the 263-hectare Ertjiesdam in the Overberg holds two critically endangered vegetation types and a strategic water source. Two older private reserves covering a further 437 hectares were brought under the same law this year, and CapeNature's acting chief executive, Mbulelo Jacobs, said every one of the reserves exists because a landowner chose a long-term commitment to nature.",
+    "src": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+    "img": "https://images.unsplash.com/photo-1794931604460-b0ee837651cc?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Robbie Cheadle, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-29",
     "cat": "Open Hands",
     "place": "Joigny, France",
