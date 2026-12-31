@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-31",
+    "cat": "Human Spirit",
+    "place": "Letcher County, Kentucky, USA",
+    "head": "A free Kentucky music class is now taught by the children who once took it.",
+    "summary": "Passing the Pick and Bow has taught banjo, dulcimer, fiddle and guitar free of charge in Letcher County, Kentucky, since 2003, and now takes students of any age rather than only third- to eighth-graders. Levi Caudill, who took lessons there as a child from Roy Tackett, came back to teach guitar alongside him, and Phoebe Wagoner teaches the fiddle tunes her own father taught her at the Cowan Music School. The songs are still passed on by ear rather than from sheet music, and the class is one of nearly 70 Junior Appalachian Musicians affiliates across seven states.",
+    "src": "Louisville Public Media",
+    "url": "https://lpm.org/news/2026-12-27/eastern-kentucky-music-program-keeps-appalachian-tradition-alive-for-over-20-years",
+    "img": "https://images.unsplash.com/photo-1777353131705-21cb08ef2422?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Brooke Balentine, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-29",
     "cat": "Human Spirit",
     "place": "Radford, Virginia, USA",
