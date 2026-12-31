@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-31",
+    "cat": "Coming Together",
+    "place": "Fórnoles, Spain",
+    "head": "A village of 40 people in Teruel has raised €35,000 to save its 14th-century sanctuary.",
+    "summary": "Fórnoles, a village of about 40 people in the Matarraña district of Teruel, has raised more than €35,000 since 3 December, beyond its €25,000 target, to begin repairs on the 14th-century Santuario de Nuestra Señora de Monserrate. The village council and the local project Planes en el Matarraña run the appeal with an unpaid team of seven, and more than 200 volunteers from across Spain have signed up to work at the site, which sits on Hispania Nostra's red list of monuments at risk. The money has already covered clearing the rubble, the roof is next, and the appeal stays open until 12 January.",
+    "src": "El Español",
+    "url": "https://www.elespanol.com/aragon/vivir/20261229/vecinos-pueblo-habitantes-movilizan-toda-espana-salvar-santuario-monserrate-navidad/1003744510233_0.html",
+    "img": "https://images.unsplash.com/photo-1723658661821-bdc3c854df51?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Pix Tresa, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-30",
     "cat": "Coming Together",
     "place": "Moulvibazar, Bangladesh",
