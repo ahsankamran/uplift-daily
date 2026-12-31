@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-31",
+    "slug": "2026-12-31",
+    "edition": 597,
+    "stories": [
+      {
+        "cat": "Nature",
+        "place": "Stanwell Park, New South Wales, Australia",
+        "head": "Fifty-four years of weeding brought a rainforest back to a headland south of Sydney.",
+        "src": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-12-26/rare-littoral-rainforest-restored-at-stanwell-park/106812742",
+        "img": "https://images.unsplash.com/photo-1694543744373-6980f00ca25a?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Quiet Kindness",
+        "place": "Bathurst, New South Wales, Australia",
+        "head": "A Bathurst grocer told a stranger to take the food and pay her later.",
+        "src": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-12-31/old-school-shops-hold-stories-of-bathurst-post-war-migration/107523944",
+        "img": "https://images.unsplash.com/photo-1786684597542-f3867abd0dc9?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Everyday Joy",
+        "place": "Vatican City",
+        "head": "A six-month-old chow chow has moved into the papal household.",
+        "src": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/meet-max-the-fluffy-white-puppy-who-recently-joined-the-popes-household-180990130/",
+        "img": "https://images.unsplash.com/photo-1637806487219-890a2ea1bcde?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Small Wonders",
+        "place": "United States and Canada",
+        "head": "More than 2,000 kinds of animal have been recorded living indoors.",
+        "src": "Phys.org",
+        "url": "https://phys.org/news/2026-12-beetles-spiders-flies-scientists-critter.html",
+        "img": "https://images.unsplash.com/photo-1693268113164-688941fb348f?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Science & Medicine",
+        "place": "Istanbul, Türkiye",
+        "head": "Dried sheep's blood makes a lime mortar that keeps water out of old walls.",
+        "src": "ScienceAlert",
+        "url": "https://www.sciencealert.com/ancient-builders-mixed-blood-into-their-mortar-now-were-learning-why",
+        "img": "https://images.unsplash.com/photo-1661171164052-fd74eb780f5d?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Global Progress",
+        "place": "Northwest Territories, Canada",
+        "head": "Twenty-one Indigenous governments now steer conservation across 380,000 square kilometres.",
+        "src": "Mongabay",
+        "url": "https://news.mongabay.com/2026/12/this-is-indigenous-sovereignty-at-work-a-new-model-for-conservation-in-canadas-north/",
+        "img": "https://images.unsplash.com/photo-1699299345657-c618a086e95a?w=1600&q=80&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "slug": "2026-12-30",
     "edition": 596,
