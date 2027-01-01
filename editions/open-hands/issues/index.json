@@ -1,5 +1,23 @@
 [
   {
+    "date": "2027-01-01",
+    "cat": "Open Hands",
+    "place": "White Oak, Virginia, USA",
+    "head": "A volunteer farm in Virginia closed the year having grown and given away more than 107,000 pounds of vegetables.",
+    "summary": "Thirty volunteers picked 546 pounds of cabbage, cauliflower, kale, collards, radishes, turnips and tomatoes on a cold Tuesday morning in White Oak, Virginia, the last harvest of 2026. The Rappahannock Education Farm, a nine-acre volunteer-run teaching farm in Stafford County, grows food only to give away, and that final picking pushed its year's total past 107,000 pounds, nearly double where it stood at the start of August. All of it goes to the Fredericksburg Regional Food Bank and five area pantries, so about 53 tons of fresh vegetables reached local tables this year, grown by people who kept none of it.",
+    "src": "Fredericksburg Free Press",
+    "url": "https://www.fredericksburgfreepress.com/2026/12/31/photos-final-harvest-caps-a-big-year-for-feeding-neighbors/",
+    "img": "https://images.unsplash.com/photo-1798113785870-da5f79470847?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Rosalie Gdy, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-31",
     "cat": "Open Hands",
     "place": "Western Cape, South Africa",
