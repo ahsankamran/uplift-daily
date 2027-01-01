@@ -1,5 +1,16 @@
 [
   {
+    "date": "2027-01-01",
+    "cat": "Global Progress",
+    "place": "Beijing and Hebei, China",
+    "head": "Beijing's longest subway line now runs across the provincial border.",
+    "summary": "Beijing's longest subway line now runs across the provincial border.",
+    "src": "China Daily",
+    "url": "https://global.chinadaily.com.cn/a/202612/26/WS6b2fb262e4b03ebf851a48f4.html",
+    "img": "https://images.unsplash.com/photo-1677811441014-4000bbd87bfe?w=1600&q=80&auto=format&fit=crop",
+    "photographer": ""
+  },
+  {
     "date": "2026-12-31",
     "cat": "Global Progress",
     "place": "Northwest Territories, Canada",
