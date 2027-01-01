@@ -1,5 +1,60 @@
 [
   {
+    "date": "2027-01-01",
+    "slug": "2027-01-01",
+    "edition": 598,
+    "stories": [
+      {
+        "cat": "Nature",
+        "place": "Anjouan, Comoros",
+        "head": "Six thousand Comorian farmers have planted 388,000 trees of their own choosing.",
+        "src": "Mongabay",
+        "url": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees/",
+        "img": "https://images.unsplash.com/photo-1771502674766-8fcbab194e67?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Small Wonders",
+        "place": "Milwaukee, Wisconsin, United States",
+        "head": "Impaired honeybees keep fanning the hive when healthy bees are beside them.",
+        "src": "Phys.org",
+        "url": "https://phys.org/news/2026-12-honeybees-cooling-behavior-workers-impaired.html",
+        "img": "https://images.unsplash.com/photo-1581271064038-11cf1c43a0b2?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Everyday Joy",
+        "place": "Letterkenny, County Donegal, Ireland",
+        "head": "Ireland's first baby of 2027 arrived four seconds after midnight.",
+        "src": "Irish Examiner",
+        "url": "https://www.irishexaminer.com/news/arid-41956201.html",
+        "img": "https://images.unsplash.com/photo-1766299884198-6240586b3450?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Quiet Kindness",
+        "place": "Fourways, Johannesburg, South Africa",
+        "head": "Sixty-seven Fourways volunteers sorted almost 400 kilograms of bottle tops.",
+        "src": "Fourways Review",
+        "url": "https://www.citizen.co.za/fourways-review/news-headlines/local-news/2026/12/28/make-kindness-a-habit-2/",
+        "img": "https://images.unsplash.com/photo-1760307837830-5d5d31fcf25f?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Science & Medicine",
+        "place": "Budapest, Hungary",
+        "head": "A free library of mosquito sounds now holds 330,369 recordings from 53 species.",
+        "src": "Phys.org",
+        "url": "https://phys.org/news/2026-12-global-library-captures-mosquito-species.html",
+        "img": "https://images.unsplash.com/photo-1698566445612-b6e552371334?w=1600&q=80&auto=format&fit=crop"
+      },
+      {
+        "cat": "Global Progress",
+        "place": "Beijing and Hebei, China",
+        "head": "Beijing's longest subway line now runs across the provincial border.",
+        "src": "China Daily",
+        "url": "https://global.chinadaily.com.cn/a/202612/26/WS6b2fb262e4b03ebf851a48f4.html",
+        "img": "https://images.unsplash.com/photo-1677811441014-4000bbd87bfe?w=1600&q=80&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "slug": "2026-12-31",
     "edition": 597,
