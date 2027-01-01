@@ -1,5 +1,23 @@
 [
   {
+    "date": "2027-01-01",
+    "cat": "Human Spirit",
+    "place": "Udaipur, India",
+    "head": "A self-taught chess player went home to Udaipur and began teaching children for free.",
+    "summary": "Chandrajeet Singh Rajawat opened his chess school in a single room in Udaipur, Rajasthan, in 2018, and it now says it has taught more than 10,000 students, between 1,000 and 1,500 of whom he still coaches himself. He began teaching at 17 to pay his own tournament entry fees, then came back to a state he says had no coaches, no infrastructure and nobody to play, and taught the local children free, later adding scholarships and donated laptops for those without a device. One of his students, Kiyana Parihar, won the under-8 girls' classical title at the 2023 Asian Youth Chess Championships in Al Ain, and Rajawat says the point is not to produce champions but to give children a chance to play.",
+    "src": "The Better India",
+    "url": "https://thebetterindia.com/changemakers/chandrajeet-rajawat-udaipur-kingdom-of-chess-12943160",
+    "img": "https://images.unsplash.com/photo-1715748141794-3d6a393675ae?w=1600&q=80&auto=format&fit=crop",
+    "photographer": "Suman Bijali, via Unsplash",
+    "selfCheck": {
+      "hardNo": "pass",
+      "linkOk": true,
+      "imageOk": true,
+      "imageMatchesSubject": true,
+      "formatOk": true
+    }
+  },
+  {
     "date": "2026-12-31",
     "cat": "Human Spirit",
     "place": "Letcher County, Kentucky, USA",
